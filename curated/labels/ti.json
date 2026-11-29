@@ -34,6 +34,10 @@
   "value": "ከተማ",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "ከተማ",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "ከተማ ፖስታ",
   "provenance": "curated",
@@ -63,6 +67,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "ቀበሌ",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "ቀበሌ",
   "provenance": "curated"
  },
@@ -118,11 +126,27 @@
   "value": "ክፍለ ሃገር",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "ክፍለ ሃገር",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "ክፍለ ሃገር",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "ክፍለ ሃገር",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "ክልል",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "ፖስታ ኮድ",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "ፖስታ ኮድ",
   "provenance": "curated"
  },

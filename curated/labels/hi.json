@@ -31,6 +31,10 @@
     "value": "शहर",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "शहर",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "पोस्ट टाउन",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "आस-पड़ोस",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "आस-पड़ोस",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "प्रांत",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "प्रांत",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "प्रांत",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "प्रांत",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "राज्य",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "पोस्टल कोड",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "पोस्टल कोड",
     "provenance": "chromium"
   },

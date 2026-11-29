@@ -31,6 +31,10 @@
   "value": "Град",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Град",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Поштански град",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Део града",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Део града",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Покрајина",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Покрајина",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Покрајина",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Покрајина",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Држава",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Поштански број",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Поштански број",
   "provenance": "chromium"
  },

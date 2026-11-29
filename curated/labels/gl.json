@@ -31,6 +31,10 @@
     "value": "Cidade",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Cidade",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Localidade postal",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Barrio",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Barrio",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Provincia",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Provincia",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Provincia",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Provincia",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Estado",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Código postal",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Código postal",
     "provenance": "chromium"
   },

@@ -31,6 +31,10 @@
   "value": "Oraș",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Oraș",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Localitate poștală",
   "provenance": "curated"
@@ -55,6 +59,10 @@
   "note": "Chișinău uses \"sector\" for urban districts."
  },
  "city.neighborhood": {
+  "value": "Cartier",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Cartier",
   "provenance": "curated"
  },
@@ -104,11 +112,27 @@
   "value": "Provincie",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provincie",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provincie",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provincie",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Stat",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Cod poștal",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Cod poștal",
   "provenance": "curated"
  },

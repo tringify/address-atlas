@@ -31,6 +31,10 @@
     "value": "Kota",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Kota",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Kota",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Kawasan",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Kawasan",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Provinsi",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Provinsi",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Provinsi",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Provinsi",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Negara Bagian",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Kode pos",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Kode pos",
     "provenance": "chromium"
   },

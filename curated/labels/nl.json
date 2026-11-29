@@ -31,6 +31,10 @@
   "value": "Plaats",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Plaats",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Post Town",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Buurt",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Buurt",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Provincie",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Provincie",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Provincie",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Provincie",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Staat",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Postcode",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Postcode",
   "provenance": "chromium"
  },

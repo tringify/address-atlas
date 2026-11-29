@@ -31,6 +31,10 @@
   "value": "Jiji",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Jiji",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Mji wa Posta",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Mtaa",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Mtaa",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Mkoa",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Mkoa",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Mkoa",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Mkoa",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Jimbo",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Msimbo wa eneo",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Msimbo wa eneo",
   "provenance": "chromium"
  },

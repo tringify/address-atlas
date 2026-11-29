@@ -31,6 +31,10 @@
   "value": "Mesto",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Mesto",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Poštový okres",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Obvod",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Obvod",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Provincia",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Provincia",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Provincia",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Provincia",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Štát",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Poštové smerovacie číslo",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Poštové smerovacie číslo",
   "provenance": "chromium"
  },

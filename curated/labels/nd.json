@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
  },
+ "city.commune": {
+  "value": "Idolobho",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
+ },
  "city.post_town": {
   "value": "Idolobho leposi",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
  },
  "city.neighborhood": {
+  "value": "Indawo yakhelene",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
+ },
+ "city.colonia": {
   "value": "Indawo yakhelene",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
  },
+ "province.province_territory": {
+  "value": "Isifundazwe",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
+ },
+ "province.region": {
+  "value": "Isifundazwe",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
+ },
+ "province.governorate": {
+  "value": "Isifundazwe",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
+ },
  "province.state": {
   "value": "Umbuso",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
  },
  "postal.postal": {
+  "value": "Ikhodi yeposi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "North Ndebele terminology drafted from Zulu-cognate forms without a native checkout-form reference."
+ },
+ "postal.postcode": {
   "value": "Ikhodi yeposi",
   "provenance": "curated",
   "confidence": "low",

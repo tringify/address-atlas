@@ -31,6 +31,10 @@
     "value": "Grad",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Grad",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Poštanski grad",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Četvrt",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Četvrt",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Pokrajina",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Pokrajina",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Pokrajina",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Pokrajina",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Savezna država",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Poštanski broj",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Poštanski broj",
     "provenance": "chromium"
   },

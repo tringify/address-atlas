@@ -31,6 +31,10 @@
   "value": "שטאָט",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "שטאָט",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "פּאָסט־שטאָט",
   "provenance": "curated",
@@ -56,6 +60,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "קוואַרטאַל",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "קוואַרטאַל",
   "provenance": "curated"
  },
@@ -109,11 +117,27 @@
   "value": "פּראָווינץ",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "פּראָווינץ",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "פּראָווינץ",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "פּראָווינץ",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "שטאַט",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "פּאָסט־קאָד",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "פּאָסט־קאָד",
   "provenance": "curated"
  },

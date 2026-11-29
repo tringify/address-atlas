@@ -31,6 +31,10 @@
   "value": "Şäher",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Şäher",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Poçta şäheri",
   "provenance": "curated",
@@ -58,6 +62,12 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Mähelle",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Turkmen (Latin); wording not verified against a Turkmen form"
+ },
+ "city.colonia": {
   "value": "Mähelle",
   "provenance": "curated",
   "confidence": "low",
@@ -111,11 +121,27 @@
   "value": "Welaýat",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Welaýat",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Welaýat",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Welaýat",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Ştat",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Poçta indeksi",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Poçta indeksi",
   "provenance": "curated"
  },

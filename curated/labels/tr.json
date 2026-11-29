@@ -31,6 +31,10 @@
   "value": "Şehir",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Şehir",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Şehir",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Mahalle",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Mahalle",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "İl",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "İl",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "İl",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "İl",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Eyalet",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Posta kodu",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Posta kodu",
   "provenance": "chromium"
  },

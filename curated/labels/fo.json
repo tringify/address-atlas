@@ -31,6 +31,10 @@
     "value": "Býur",
     "provenance": "curated"
   },
+  "city.commune": {
+    "value": "Býur",
+    "provenance": "curated"
+  },
   "city.post_town": {
     "value": "Postbýur",
     "provenance": "curated"
@@ -56,6 +60,10 @@
     "provenance": "curated"
   },
   "city.neighborhood": {
+    "value": "Grannalag",
+    "provenance": "curated"
+  },
+  "city.colonia": {
     "value": "Grannalag",
     "provenance": "curated"
   },
@@ -108,11 +116,33 @@
     "confidence": "low",
     "note": "Loan; no established Faroese term."
   },
+  "province.province_territory": {
+    "value": "Provins",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Loan; no established Faroese term."
+  },
+  "province.region": {
+    "value": "Provins",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Loan; no established Faroese term."
+  },
+  "province.governorate": {
+    "value": "Provins",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Loan; no established Faroese term."
+  },
   "province.state": {
     "value": "Statur",
     "provenance": "curated"
   },
   "postal.postal": {
+    "value": "Postnummar",
+    "provenance": "curated"
+  },
+  "postal.postcode": {
     "value": "Postnummar",
     "provenance": "curated"
   },

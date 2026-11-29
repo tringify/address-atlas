@@ -47,6 +47,12 @@
     "confidence": "low",
     "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
   },
+  "city.commune": {
+    "value": "Du",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
+  },
   "city.post_town": {
     "value": "Post du",
     "provenance": "curated",
@@ -78,6 +84,12 @@
     "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
   },
   "city.neighborhood": {
+    "value": "Duƒe",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
+  },
+  "city.colonia": {
     "value": "Duƒe",
     "provenance": "curated",
     "confidence": "low",
@@ -149,6 +161,24 @@
     "confidence": "low",
     "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
   },
+  "province.province_territory": {
+    "value": "Nutome",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
+  },
+  "province.region": {
+    "value": "Nutome",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
+  },
+  "province.governorate": {
+    "value": "Nutome",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
+  },
   "province.state": {
     "value": "Dukɔa ƒe akpa",
     "provenance": "curated",
@@ -156,6 +186,12 @@
     "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
   },
   "postal.postal": {
+    "value": "Post kɔd",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Ewe: forms in Ghana/Togo are normally in English/French; no established Ewe form terminology found; best-effort, needs native review."
+  },
+  "postal.postcode": {
     "value": "Post kɔd",
     "provenance": "curated",
     "confidence": "low",

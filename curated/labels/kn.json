@@ -31,6 +31,10 @@
   "value": "ನಗರ",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "ನಗರ",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "ಪೋಸ್ಟ್‌ನ ಪಟ್ಟಣ",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "ನೆರೆಹೊರೆ",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "ನೆರೆಹೊರೆ",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "ಪ್ರಾಂತ್ಯ",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "ಪ್ರಾಂತ್ಯ",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "ಪ್ರಾಂತ್ಯ",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "ಪ್ರಾಂತ್ಯ",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ರಾಜ್ಯ",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "ಪೋಸ್ಟಲ್ ಕೋಡ್",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "ಪೋಸ್ಟಲ್ ಕೋಡ್",
   "provenance": "chromium"
  },

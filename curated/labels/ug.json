@@ -31,6 +31,10 @@
   "value": "شەھەر",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "شەھەر",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "پوچتا شەھىرى",
   "provenance": "curated",
@@ -58,6 +62,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "مەھەللە",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "مەھەللە",
   "provenance": "curated"
  },
@@ -113,11 +121,27 @@
   "value": "ئۆلكە",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "ئۆلكە",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "ئۆلكە",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "ئۆلكە",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "شتات",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "پوچتا نومۇرى",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "پوچتا نومۇرى",
   "provenance": "curated"
  },

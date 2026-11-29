@@ -31,6 +31,10 @@
   "value": "شہر",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "شہر",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "پوسٹ ٹاؤن",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "نواحی علاقہ",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "نواحی علاقہ",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "صوبہ",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "صوبہ",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "صوبہ",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "صوبہ",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ریاست",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "پوسٹل کوڈ",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "پوسٹل کوڈ",
   "provenance": "chromium"
  },

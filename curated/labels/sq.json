@@ -31,6 +31,10 @@
   "value": "Qyteti",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Qyteti",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Zyra postare lokale",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Lagjja",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Lagjja",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Krahina",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Krahina",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Krahina",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Krahina",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Shteti",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Kodi postar",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Kodi postar",
   "provenance": "chromium"
  },

@@ -31,6 +31,11 @@
   "value": "City",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Commune",
+  "provenance": "curated",
+  "checked": true
+ },
  "city.post_town": {
   "value": "Post Town",
   "provenance": "chromium"
@@ -54,6 +59,11 @@
  "city.neighborhood": {
   "value": "Neighborhood",
   "provenance": "chromium"
+ },
+ "city.colonia": {
+  "value": "Neighborhood",
+  "provenance": "curated",
+  "checked": true
  },
  "province.area": {
   "value": "Area",
@@ -99,6 +109,21 @@
   "value": "Province",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Province",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.region": {
+  "value": "Region",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.governorate": {
+  "value": "Governorate",
+  "provenance": "curated",
+  "checked": true
+ },
  "province.state": {
   "value": "State",
   "provenance": "chromium"
@@ -106,6 +131,11 @@
  "postal.postal": {
   "value": "Postal code",
   "provenance": "chromium"
+ },
+ "postal.postcode": {
+  "value": "Postcode",
+  "provenance": "curated",
+  "checked": true
  },
  "postal.zip": {
   "value": "ZIP code",

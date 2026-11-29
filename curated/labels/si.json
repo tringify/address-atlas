@@ -33,6 +33,10 @@
   "value": "නගරය",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "නගරය",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "තැපැල් නගරය",
   "provenance": "chromium"
@@ -54,6 +58,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "වටපිටාව",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "වටපිටාව",
   "provenance": "chromium"
  },
@@ -101,11 +109,27 @@
   "value": "පළාත",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "පළාත",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "පළාත",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "පළාත",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ජනපදය",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "තැපැල් කේතය",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "තැපැල් කේතය",
   "provenance": "chromium"
  },

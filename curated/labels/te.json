@@ -31,6 +31,10 @@
   "value": "నగరం",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "నగరం",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "తపాలా పట్టణం",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "పరిసరాలు",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "పరిసరాలు",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "ప్రావిన్స్",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "ప్రావిన్స్",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "ప్రావిన్స్",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "ప్రావిన్స్",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "రాష్ట్రం",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "పోస్టల్ కోడ్",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "పోస్టల్ కోడ్",
   "provenance": "chromium"
  },

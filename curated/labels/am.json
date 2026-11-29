@@ -32,6 +32,10 @@
   "value": "ከተማ",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "ከተማ",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "የፖስታ ከተማ",
   "provenance": "chromium"
@@ -53,6 +57,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "ሰፈር",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "ሰፈር",
   "provenance": "chromium"
  },
@@ -100,11 +108,27 @@
   "value": "ጠቅላይ ግዛት",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "ጠቅላይ ግዛት",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "ጠቅላይ ግዛት",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "ጠቅላይ ግዛት",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ግዛት",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "የፖስታ ኮድ",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "የፖስታ ኮድ",
   "provenance": "chromium"
  },

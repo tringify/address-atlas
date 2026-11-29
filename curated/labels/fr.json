@@ -13,12 +13,14 @@
   "checked": true
  },
  "fields.company": {
-  "value": "Organisation",
-  "provenance": "chromium"
+  "value": "Entreprise",
+  "provenance": "curated",
+  "checked": true
  },
  "fields.address1": {
-  "value": "Adresse postale",
-  "provenance": "chromium"
+  "value": "Adresse",
+  "provenance": "curated",
+  "checked": true
  },
  "fields.phone": {
   "value": "Téléphone",
@@ -32,13 +34,20 @@
   "value": "Ville",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Commune",
+  "provenance": "curated",
+  "checked": true
+ },
  "city.post_town": {
-  "value": "Ville postale",
-  "provenance": "chromium"
+  "value": "Localité",
+  "provenance": "curated",
+  "checked": true
  },
  "city.suburb": {
-  "value": "Banlieue",
-  "provenance": "chromium"
+  "value": "Quartier",
+  "provenance": "curated",
+  "checked": true
  },
  "city.townland": {
   "value": "Quartier",
@@ -55,6 +64,11 @@
  "city.neighborhood": {
   "value": "Quartier",
   "provenance": "chromium"
+ },
+ "city.colonia": {
+  "value": "Quartier",
+  "provenance": "curated",
+  "checked": true
  },
  "province.area": {
   "value": "Zone",
@@ -97,8 +111,24 @@
   "provenance": "chromium"
  },
  "province.province": {
-  "value": "Département",
-  "provenance": "chromium"
+  "value": "Province",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.province_territory": {
+  "value": "Province ou territoire",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.region": {
+  "value": "Région",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.governorate": {
+  "value": "Gouvernorat",
+  "provenance": "curated",
+  "checked": true
  },
  "province.state": {
   "value": "État",
@@ -107,6 +137,11 @@
  "postal.postal": {
   "value": "Code postal",
   "provenance": "chromium"
+ },
+ "postal.postcode": {
+  "value": "Code postal",
+  "provenance": "curated",
+  "checked": true
  },
  "postal.zip": {
   "value": "Code postal",

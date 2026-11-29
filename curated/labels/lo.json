@@ -33,6 +33,10 @@
   "value": "ເມືອງ",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "ເມືອງ",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "ເມືອງ​ທີ່ຈັດ​ສົ່ງ",
   "provenance": "chromium"
@@ -54,6 +58,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "ຄຸ້ມບ້ານ",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "ຄຸ້ມບ້ານ",
   "provenance": "chromium"
  },
@@ -101,11 +109,27 @@
   "value": "ແຂວງ",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "ແຂວງ",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "ແຂວງ",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "ແຂວງ",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ລັດ",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "ລະຫັດໄປສະນີ",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "ລະຫັດໄປສະນີ",
   "provenance": "chromium"
  },

@@ -46,6 +46,12 @@
   "confidence": "low",
   "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
  },
+ "city.commune": {
+  "value": "Gbätä",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
+ },
  "city.post_town": {
   "value": "Gbätä ti posta",
   "provenance": "curated",
@@ -77,6 +83,12 @@
   "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
  },
  "city.neighborhood": {
+  "value": "Kartiê",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "loan from French 'quartier'"
+ },
+ "city.colonia": {
   "value": "Kartiê",
   "provenance": "curated",
   "confidence": "low",
@@ -144,12 +156,36 @@
   "confidence": "low",
   "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
  },
+ "province.province_territory": {
+  "value": "Provînsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
+ },
+ "province.region": {
+  "value": "Provînsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
+ },
+ "province.governorate": {
+  "value": "Provînsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
+ },
  "province.state": {
   "value": "Leta",
   "provenance": "curated",
   "checked": true
  },
  "postal.postal": {
+  "value": "Kôdë ti posta",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Sango has very limited technical vocabulary and forms in the CAR are in French; rendering not verified"
+ },
+ "postal.postcode": {
   "value": "Kôdë ti posta",
   "provenance": "curated",
   "confidence": "low",

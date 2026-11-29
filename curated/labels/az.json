@@ -31,6 +31,10 @@
     "value": "Şəhər",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Şəhər",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Poçtun yerləşdiyi şəhər",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Yaxın yerlər",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Yaxın yerlər",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Vilayət",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Vilayət",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Vilayət",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Vilayət",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Dövlət",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Poçt kodu",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Poçt kodu",
     "provenance": "chromium"
   },

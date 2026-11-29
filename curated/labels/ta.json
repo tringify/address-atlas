@@ -31,6 +31,10 @@
   "value": "நகரம்",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "நகரம்",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "அஞ்சல் நகரம்",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "அருகிலுள்ள இடம்",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "அருகிலுள்ள இடம்",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "பிராந்தியம்",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "பிராந்தியம்",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "பிராந்தியம்",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "பிராந்தியம்",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "மாநிலம்",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "அஞ்சல் குறியீடு",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "அஞ்சல் குறியீடு",
   "provenance": "chromium"
  },

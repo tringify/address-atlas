@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
  },
+ "city.commune": {
+  "value": "شہر",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
+ },
  "city.post_town": {
   "value": "ڈاک شہر",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
  },
  "city.neighborhood": {
+  "value": "محلہٕ",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
+ },
+ "city.colonia": {
   "value": "محلہٕ",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
  },
+ "province.province_territory": {
+  "value": "صوبہٕ",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
+ },
+ "province.region": {
+  "value": "صوبہٕ",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
+ },
+ "province.governorate": {
+  "value": "صوبہٕ",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
+ },
  "province.state": {
   "value": "ریاست",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
  },
  "postal.postal": {
+  "value": "ڈاک کوڈ",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kashmiri (Perso-Arabic) forms are rare; drafted from Urdu-influenced usage without a native reference."
+ },
+ "postal.postcode": {
   "value": "ڈاک کوڈ",
   "provenance": "curated",
   "confidence": "low",

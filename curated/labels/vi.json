@@ -31,6 +31,10 @@
   "value": "Thành phố",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Thành phố",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Thị trấn theo quy định của bưu điện",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Vùng lân cận",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Vùng lân cận",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Tỉnh",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Tỉnh",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Tỉnh",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Tỉnh",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Tỉnh/Bang",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Mã bưu chính",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Mã bưu chính",
   "provenance": "chromium"
  },

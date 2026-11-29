@@ -32,6 +32,10 @@
   "value": "Magaalo",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Magaalo",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Magaalada boostada",
   "provenance": "curated",
@@ -59,6 +63,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Xaafad",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Xaafad",
   "provenance": "curated"
  },
@@ -112,11 +120,27 @@
   "value": "Gobol",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Gobol",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Gobol",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Gobol",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Dawlad goboleed",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Koodhka boostada",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Koodhka boostada",
   "provenance": "curated"
  },

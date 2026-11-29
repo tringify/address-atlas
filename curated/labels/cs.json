@@ -31,6 +31,10 @@
     "value": "Město",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Město",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Sídlo pošty",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Čtvrť",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Čtvrť",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Provincie",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Provincie",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Provincie",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Provincie",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Stát/kraj",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "PSČ",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "PSČ",
     "provenance": "chromium"
   },

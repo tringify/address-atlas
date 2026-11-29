@@ -31,6 +31,10 @@
   "value": "城市",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "城市",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "邮政区域",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "街区",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "街区",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "州/省/自治区/直辖市",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "州/省/自治区/直辖市",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "州/省/自治区/直辖市",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "州/省/自治区/直辖市",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "州/省/直辖市/自治区",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "邮政编码",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "邮政编码",
   "provenance": "chromium"
  },

@@ -33,6 +33,10 @@
   "value": "ទីក្រុង",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "ទីក្រុង",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "ប៉ុស្តិ៍​ទី​ក្រុង",
   "provenance": "chromium"
@@ -54,6 +58,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "អ្នក​ជិត​ខាង",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "អ្នក​ជិត​ខាង",
   "provenance": "chromium"
  },
@@ -101,11 +109,27 @@
   "value": "ខេត្ត",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "ខេត្ត",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "ខេត្ត",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "ខេត្ត",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "រដ្ឋ",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "លេខកូដប្រៃសណីយ៍",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "លេខកូដប្រៃសណីយ៍",
   "provenance": "chromium"
  },

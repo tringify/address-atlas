@@ -33,6 +33,10 @@
   "value": "Ìlú",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Ìlú",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Ìlú ìfìwéránṣẹ́",
   "provenance": "curated",
@@ -62,6 +66,10 @@
   "note": "Yoruba; Nigerian forms are usually in English, wording not verified"
  },
  "city.neighborhood": {
+  "value": "Àdúgbò",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Àdúgbò",
   "provenance": "curated"
  },
@@ -121,11 +129,33 @@
   "confidence": "low",
   "note": "Yoruba; Nigerian forms are usually in English, wording not verified"
  },
+ "province.province_territory": {
+  "value": "Ẹkùn",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Yoruba; Nigerian forms are usually in English, wording not verified"
+ },
+ "province.region": {
+  "value": "Ẹkùn",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Yoruba; Nigerian forms are usually in English, wording not verified"
+ },
+ "province.governorate": {
+  "value": "Ẹkùn",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Yoruba; Nigerian forms are usually in English, wording not verified"
+ },
  "province.state": {
   "value": "Ìpínlẹ̀",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Kóòdù ìfìwéránṣẹ́",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kóòdù ìfìwéránṣẹ́",
   "provenance": "curated"
  },

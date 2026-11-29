@@ -31,6 +31,10 @@
     "value": "עיר",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "עיר",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "מיקוד עיר (בריטניה)",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "שכונה",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "שכונה",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "פרובינציה",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "פרובינציה",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "פרובינציה",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "פרובינציה",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "מדינה",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "מיקוד",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "מיקוד",
     "provenance": "chromium"
   },

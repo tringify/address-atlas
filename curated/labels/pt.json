@@ -31,6 +31,10 @@
   "value": "Cidade",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Cidade",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Cidade postal",
   "provenance": "curated",
@@ -57,6 +61,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Bairro",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Bairro",
   "provenance": "curated"
  },
@@ -106,11 +114,27 @@
   "value": "Província",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Província",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Província",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Província",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Estado",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "CEP",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "CEP",
   "provenance": "curated"
  },

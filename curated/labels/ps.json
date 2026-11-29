@@ -31,6 +31,10 @@
   "value": "ښار",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "ښار",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "پوستي ښار",
   "provenance": "curated"
@@ -53,6 +57,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "محله",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "محله",
   "provenance": "curated"
  },
@@ -106,11 +114,27 @@
   "value": "ولایت",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "ولایت",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "ولایت",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "ولایت",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "ایالت",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "پوستي کوډ",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "پوستي کوډ",
   "provenance": "curated"
  },

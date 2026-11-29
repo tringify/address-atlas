@@ -31,6 +31,10 @@
     "value": "চহৰ",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "চহৰ",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "ডাক চহৰ",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "চুবুৰীয়া অঞ্চল",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "চুবুৰীয়া অঞ্চল",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "প্ৰদেশ",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "প্ৰদেশ",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "প্ৰদেশ",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "প্ৰদেশ",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "ৰাজ্য",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "পিন ক'ড",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "পিন ক'ড",
     "provenance": "chromium"
   },

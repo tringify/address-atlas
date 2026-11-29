@@ -31,6 +31,10 @@
     "value": "Քաղաք",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Քաղաք",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Քաղաք՝ փոստային բաժանմունքով",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Թաղամաս",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Թաղամաս",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Գավառ",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Գավառ",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Գավառ",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Գավառ",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Նահանգ",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Փոստային դասիչ",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Փոստային դասիչ",
     "provenance": "chromium"
   },

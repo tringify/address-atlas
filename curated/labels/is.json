@@ -31,6 +31,10 @@
   "value": "Borg",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Borg",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Póststöð",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Hverfi",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Hverfi",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Hérað",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Hérað",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Hérað",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Hérað",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Ríki",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Póstnúmer",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Póstnúmer",
   "provenance": "chromium"
  },

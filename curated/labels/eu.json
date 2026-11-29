@@ -31,6 +31,10 @@
     "value": "Hiria",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Hiria",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Udalerria",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Auzoa",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Auzoa",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Probintzia",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Probintzia",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Probintzia",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Probintzia",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Estatua",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Posta-kodea",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Posta-kodea",
     "provenance": "chromium"
   },

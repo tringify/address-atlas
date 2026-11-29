@@ -46,6 +46,12 @@
   "confidence": "low",
   "note": "Oromo address-form terminology drafted without a native checkout-form reference."
  },
+ "city.commune": {
+  "value": "Magaalaa",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Oromo address-form terminology drafted without a native checkout-form reference."
+ },
  "city.post_town": {
   "value": "Magaalaa poostaa",
   "provenance": "curated",
@@ -77,6 +83,12 @@
   "note": "Oromo address-form terminology drafted without a native checkout-form reference."
  },
  "city.neighborhood": {
+  "value": "Ollaa",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Oromo address-form terminology drafted without a native checkout-form reference."
+ },
+ "city.colonia": {
   "value": "Ollaa",
   "provenance": "curated",
   "confidence": "low",
@@ -145,6 +157,21 @@
   "provenance": "curated",
   "checked": true
  },
+ "province.province_territory": {
+  "value": "Provinsii",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.region": {
+  "value": "Provinsii",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.governorate": {
+  "value": "Provinsii",
+  "provenance": "curated",
+  "checked": true
+ },
  "province.state": {
   "value": "Naannoo",
   "provenance": "curated",
@@ -152,6 +179,12 @@
   "note": "Oromo address-form terminology drafted without a native checkout-form reference."
  },
  "postal.postal": {
+  "value": "Lakkoofsa poostaa",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Oromo address-form terminology drafted without a native checkout-form reference."
+ },
+ "postal.postcode": {
   "value": "Lakkoofsa poostaa",
   "provenance": "curated",
   "confidence": "low",

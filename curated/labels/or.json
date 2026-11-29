@@ -33,6 +33,10 @@
   "value": "ସହର",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "ସହର",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "ପୋଷ୍ଟ ସହର",
   "provenance": "chromium"
@@ -54,6 +58,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "ପାଖାପାଖି ଅଞ୍ଚଳ",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "ପାଖାପାଖି ଅଞ୍ଚଳ",
   "provenance": "chromium"
  },
@@ -101,11 +109,27 @@
   "value": "ପ୍ରଦେଶ",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "ପ୍ରଦେଶ",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "ପ୍ରଦେଶ",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "ପ୍ରଦେଶ",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ରାଜ୍ୟ",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "ପୋଷ୍ଟାଲ୍ କୋଡ୍",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "ପୋଷ୍ଟାଲ୍ କୋଡ୍",
   "provenance": "chromium"
  },

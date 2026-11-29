@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
  },
+ "city.commune": {
+  "value": "Kuropɔn",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
+ },
  "city.post_town": {
   "value": "Post kurow",
   "provenance": "curated",
@@ -77,6 +83,12 @@
   "checked": true
  },
  "city.neighborhood": {
+  "value": "Mpɔtam",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
+ },
+ "city.colonia": {
   "value": "Mpɔtam",
   "provenance": "curated",
   "confidence": "low",
@@ -147,12 +159,36 @@
   "confidence": "low",
   "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
  },
+ "province.province_territory": {
+  "value": "Mantam",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
+ },
+ "province.region": {
+  "value": "Mantam",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
+ },
+ "province.governorate": {
+  "value": "Mantam",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
+ },
  "province.state": {
   "value": "Steet",
   "provenance": "curated",
   "checked": true
  },
  "postal.postal": {
+  "value": "Post kood",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Akan (Twi): Ghanaian forms are normally in English; no established Twi form terminology found; best-effort, needs native review."
+ },
+ "postal.postcode": {
   "value": "Post kood",
   "provenance": "curated",
   "confidence": "low",

@@ -33,6 +33,10 @@
   "value": "မြို့",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "မြို့",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "စာတိုက် မြို့",
   "provenance": "chromium"
@@ -54,6 +58,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "အိမ်နီးချင်းများ",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "အိမ်နီးချင်းများ",
   "provenance": "chromium"
  },
@@ -101,11 +109,27 @@
   "value": "တိုင်း",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "တိုင်း",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "တိုင်း",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "တိုင်း",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ပြည်နယ်",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "စာပို့သင်္ကေတ",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "စာပို့သင်္ကေတ",
   "provenance": "chromium"
  },

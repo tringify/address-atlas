@@ -46,6 +46,12 @@
   "confidence": "low",
   "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
  },
+ "city.commune": {
+  "value": "Dugu",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
+ },
  "city.post_town": {
   "value": "Pɔsita dugu",
   "provenance": "curated",
@@ -76,6 +82,12 @@
   "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
  },
  "city.neighborhood": {
+  "value": "Kin",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
+ },
+ "city.colonia": {
   "value": "Kin",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
  },
+ "province.province_territory": {
+  "value": "Mara",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
+ },
+ "province.region": {
+  "value": "Mara",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
+ },
+ "province.governorate": {
+  "value": "Mara",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
+ },
  "province.state": {
   "value": "Sitati",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
  },
  "postal.postal": {
+  "value": "Pɔsita nimɔrɔ",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Bambara: Malian forms are normally in French; no established Bambara form terminology found; best-effort, needs native review."
+ },
+ "postal.postcode": {
   "value": "Pɔsita nimɔrɔ",
   "provenance": "curated",
   "confidence": "low",

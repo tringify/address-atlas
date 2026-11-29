@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
  },
+ "city.commune": {
+  "value": "Engumba",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
+ },
  "city.post_town": {
   "value": "Engumba ya posita",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
  },
  "city.neighborhood": {
+  "value": "Kartyé",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
+ },
+ "city.colonia": {
   "value": "Kartyé",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
  },
+ "province.province_territory": {
+  "value": "Provínsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
+ },
+ "province.region": {
+  "value": "Provínsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
+ },
+ "province.governorate": {
+  "value": "Provínsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
+ },
  "province.state": {
   "value": "Leta",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
  },
  "postal.postal": {
+  "value": "Kódi ya posita",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Lingala address-form terminology drafted without a native checkout-form reference; French is used on most DRC/Congo forms."
+ },
+ "postal.postcode": {
   "value": "Kódi ya posita",
   "provenance": "curated",
   "confidence": "low",

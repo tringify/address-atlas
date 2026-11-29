@@ -32,6 +32,10 @@
     "value": "Lungsod",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Lungsod",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Post Town",
     "provenance": "chromium"
@@ -53,6 +57,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Kapitbahayan",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Kapitbahayan",
     "provenance": "chromium"
   },
@@ -100,11 +108,27 @@
     "value": "Lalawigan",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Lalawigan",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Lalawigan",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Lalawigan",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Estado",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Postal code",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Postal code",
     "provenance": "chromium"
   },

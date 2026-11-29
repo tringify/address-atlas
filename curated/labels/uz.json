@@ -31,6 +31,10 @@
   "value": "Shahar",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Shahar",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Post-taun",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Mahalla",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Mahalla",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Tuman",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Tuman",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Tuman",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Tuman",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Shtat",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Pochta indeksi",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Pochta indeksi",
   "provenance": "chromium"
  },

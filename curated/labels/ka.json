@@ -31,6 +31,10 @@
   "value": "ქალაქი",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "ქალაქი",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "საფოსტო ქალაქი",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "ოლქი",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "ოლქი",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "პროვინცია",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "პროვინცია",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "პროვინცია",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "პროვინცია",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "შტატი",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "საფოსტო კოდი",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "საფოსტო კოდი",
   "provenance": "chromium"
  },

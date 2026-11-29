@@ -31,6 +31,10 @@
   "value": "Miestas",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Miestas",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Pašto miestas",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Kaimynystė",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Kaimynystė",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Provincija",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Provincija",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Provincija",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Provincija",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Valstija",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Pašto kodas",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Pašto kodas",
   "provenance": "chromium"
  },

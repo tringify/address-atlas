@@ -31,6 +31,10 @@
   "value": "시/군/구",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "시/군/구",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "포스트 타운",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "동/읍/면",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "동/읍/면",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "주/도",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "주/도",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "주/도",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "주/도",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "시/도",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "우편번호",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "우편번호",
   "provenance": "chromium"
  },

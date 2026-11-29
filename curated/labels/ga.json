@@ -31,6 +31,10 @@
     "value": "Cathair",
     "provenance": "curated"
   },
+  "city.commune": {
+    "value": "Cathair",
+    "provenance": "curated"
+  },
   "city.post_town": {
     "value": "Baile poist",
     "provenance": "curated"
@@ -52,6 +56,10 @@
     "provenance": "curated"
   },
   "city.neighborhood": {
+    "value": "Comharsanacht",
+    "provenance": "curated"
+  },
+  "city.colonia": {
     "value": "Comharsanacht",
     "provenance": "curated"
   },
@@ -104,11 +112,27 @@
     "value": "Cúige",
     "provenance": "curated"
   },
+  "province.province_territory": {
+    "value": "Cúige",
+    "provenance": "curated"
+  },
+  "province.region": {
+    "value": "Cúige",
+    "provenance": "curated"
+  },
+  "province.governorate": {
+    "value": "Cúige",
+    "provenance": "curated"
+  },
   "province.state": {
     "value": "Stát",
     "provenance": "curated"
   },
   "postal.postal": {
+    "value": "Cód poist",
+    "provenance": "curated"
+  },
+  "postal.postcode": {
     "value": "Cód poist",
     "provenance": "curated"
   },

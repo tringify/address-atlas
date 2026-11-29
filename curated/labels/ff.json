@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
  },
+ "city.commune": {
+  "value": "Saare",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
+ },
  "city.post_town": {
   "value": "Saare poste",
   "provenance": "curated",
@@ -77,6 +83,12 @@
   "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
  },
  "city.neighborhood": {
+  "value": "Kartiye",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
+ },
+ "city.colonia": {
   "value": "Kartiye",
   "provenance": "curated",
   "confidence": "low",
@@ -148,6 +160,24 @@
   "confidence": "low",
   "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
  },
+ "province.province_territory": {
+  "value": "Diiwaan",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
+ },
+ "province.region": {
+  "value": "Diiwaan",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
+ },
+ "province.governorate": {
+  "value": "Diiwaan",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
+ },
  "province.state": {
   "value": "Leydi",
   "provenance": "curated",
@@ -155,6 +185,12 @@
   "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
  },
  "postal.postal": {
+  "value": "Kod poste",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Fula (Latin script, Pulaar/Pular orthography): no established form terminology found; best-effort, needs native review."
+ },
+ "postal.postcode": {
   "value": "Kod poste",
   "provenance": "curated",
   "confidence": "low",

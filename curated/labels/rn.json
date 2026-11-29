@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
  },
+ "city.commune": {
+  "value": "Igisagara",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
+ },
  "city.post_town": {
   "value": "Igisagara c'iposita",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
  },
  "city.neighborhood": {
+  "value": "Ikaritiye",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "loan from French 'quartier', used in Bujumbura"
+ },
+ "city.colonia": {
   "value": "Ikaritiye",
   "provenance": "curated",
   "confidence": "low",
@@ -144,6 +156,24 @@
   "confidence": "low",
   "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
  },
+ "province.province_territory": {
+  "value": "Intara",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
+ },
+ "province.region": {
+  "value": "Intara",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
+ },
+ "province.governorate": {
+  "value": "Intara",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
+ },
  "province.state": {
   "value": "Leta",
   "provenance": "curated",
@@ -151,6 +181,12 @@
   "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
  },
  "postal.postal": {
+  "value": "Inomero y'iposita",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kirundi; forms in Burundi are mostly in French, no established Kirundi checkout terminology found"
+ },
+ "postal.postcode": {
   "value": "Inomero y'iposita",
   "provenance": "curated",
   "confidence": "low",

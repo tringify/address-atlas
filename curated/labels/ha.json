@@ -31,6 +31,10 @@
     "value": "Birni",
     "provenance": "curated"
   },
+  "city.commune": {
+    "value": "Birni",
+    "provenance": "curated"
+  },
   "city.post_town": {
     "value": "Garin gidan waya",
     "provenance": "curated"
@@ -54,6 +58,10 @@
     "provenance": "curated"
   },
   "city.neighborhood": {
+    "value": "Unguwa",
+    "provenance": "curated"
+  },
+  "city.colonia": {
     "value": "Unguwa",
     "provenance": "curated"
   },
@@ -108,11 +116,27 @@
     "value": "Lardi",
     "provenance": "curated"
   },
+  "province.province_territory": {
+    "value": "Lardi",
+    "provenance": "curated"
+  },
+  "province.region": {
+    "value": "Lardi",
+    "provenance": "curated"
+  },
+  "province.governorate": {
+    "value": "Lardi",
+    "provenance": "curated"
+  },
   "province.state": {
     "value": "Jiha",
     "provenance": "curated"
   },
   "postal.postal": {
+    "value": "Lambar gidan waya",
+    "provenance": "curated"
+  },
+  "postal.postcode": {
     "value": "Lambar gidan waya",
     "provenance": "curated"
   },

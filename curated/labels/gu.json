@@ -31,6 +31,10 @@
     "value": "શહેર",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "શહેર",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "પોસ્ટ ટાઉન",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "પડોશ",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "પડોશ",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "પ્રાંત",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "પ્રાંત",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "પ્રાંત",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "પ્રાંત",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "રાજ્ય",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "પોસ્ટલ કોડ",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "પોસ્ટલ કોડ",
     "provenance": "chromium"
   },

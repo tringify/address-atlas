@@ -31,6 +31,10 @@
   "value": "By",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "By",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Poststad",
   "provenance": "curated"
@@ -55,6 +59,10 @@
   "checked": true
  },
  "city.neighborhood": {
+  "value": "Nabolag",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Nabolag",
   "provenance": "curated"
  },
@@ -102,11 +110,27 @@
   "value": "Provins",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provins",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provins",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provins",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Delstat",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Postnummer",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Postnummer",
   "provenance": "curated"
  },
