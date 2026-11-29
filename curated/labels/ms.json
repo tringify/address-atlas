@@ -31,6 +31,10 @@
   "value": "Bandar",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Bandar",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Bandar Pos",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Kawasan kejiranan",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Kawasan kejiranan",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Wilayah",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Wilayah",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Wilayah",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Wilayah",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Negeri",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Poskod",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Poskod",
   "provenance": "chromium"
  },

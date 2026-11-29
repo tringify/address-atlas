@@ -46,6 +46,11 @@
   "provenance": "curated",
   "checked": true
  },
+ "city.commune": {
+  "value": "Obodo ukwu",
+  "provenance": "curated",
+  "checked": true
+ },
  "city.post_town": {
   "value": "Obodo post",
   "provenance": "curated",
@@ -76,6 +81,12 @@
   "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
  },
  "city.neighborhood": {
+  "value": "Agbata obi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "city.colonia": {
   "value": "Agbata obi",
   "provenance": "curated",
   "confidence": "low",
@@ -145,6 +156,24 @@
   "confidence": "low",
   "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
  },
+ "province.province_territory": {
+  "value": "Mpaghara ukwu",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "province.region": {
+  "value": "Mpaghara ukwu",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "province.governorate": {
+  "value": "Mpaghara ukwu",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
  "province.state": {
   "value": "Steeti",
   "provenance": "curated",
@@ -152,6 +181,12 @@
   "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
  },
  "postal.postal": {
+  "value": "Koodu post",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Igbo address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "postal.postcode": {
   "value": "Koodu post",
   "provenance": "curated",
   "confidence": "low",

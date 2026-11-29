@@ -31,6 +31,10 @@
     "value": "Град",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Град",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Град с пощенска станция",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Квартал",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Квартал",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Провинция",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Провинция",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Провинция",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Провинция",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Щат",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Пощенски код",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Пощенски код",
     "provenance": "chromium"
   },

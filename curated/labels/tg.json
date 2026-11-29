@@ -31,6 +31,10 @@
   "value": "Шаҳр",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Шаҳр",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Шаҳри почта",
   "provenance": "curated",
@@ -58,6 +62,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Маҳалла",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Маҳалла",
   "provenance": "curated"
  },
@@ -109,11 +117,27 @@
   "value": "Музофот",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Музофот",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Музофот",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Музофот",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Иёлат",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Индекси почта",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Индекси почта",
   "provenance": "curated"
  },

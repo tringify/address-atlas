@@ -31,6 +31,10 @@
   "value": "Шаар",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Шаар",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Почта бөлүмү",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Район",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Район",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Чөлкөм",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Чөлкөм",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Чөлкөм",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Чөлкөм",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Штат",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Почта индекси",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Почта индекси",
   "provenance": "chromium"
  },

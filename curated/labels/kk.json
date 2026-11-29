@@ -31,6 +31,10 @@
   "value": "Қала",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Қала",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Қала",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Аудан",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Аудан",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Провинция",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Провинция",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Провинция",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Провинция",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Штат",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Пошта индексі",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Пошта индексі",
   "provenance": "chromium"
  },

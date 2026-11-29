@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
  },
+ "city.commune": {
+  "value": "Cita",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
+ },
  "city.post_town": {
   "value": "Tre bost",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
  },
  "city.neighborhood": {
+  "value": "Kentrevogeth",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
+ },
+ "city.colonia": {
   "value": "Kentrevogeth",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
  },
+ "province.province_territory": {
+  "value": "Provyns",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
+ },
+ "province.region": {
+  "value": "Provyns",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
+ },
+ "province.governorate": {
+  "value": "Provyns",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
+ },
  "province.state": {
   "value": "Stat",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
  },
  "postal.postal": {
+  "value": "Kod post",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Cornish revival terminology (SWF-ish); no established checkout-form usage to check against."
+ },
+ "postal.postcode": {
   "value": "Kod post",
   "provenance": "curated",
   "confidence": "low",

@@ -31,6 +31,10 @@
   "value": "Bajar",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Bajar",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Bajarê postayê",
   "provenance": "curated"
@@ -54,6 +58,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Tax",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Tax",
   "provenance": "curated"
  },
@@ -105,11 +113,27 @@
   "value": "Parêzgeh",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Parêzgeh",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Parêzgeh",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Parêzgeh",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Eyalet",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Koda postayê",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Koda postayê",
   "provenance": "curated"
  },

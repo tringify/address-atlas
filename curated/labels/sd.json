@@ -31,6 +31,10 @@
   "value": "شهر",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "شهر",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "پوسٽ شهر",
   "provenance": "curated",
@@ -58,6 +62,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "پاڙو",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "پاڙو",
   "provenance": "curated"
  },
@@ -113,11 +121,27 @@
   "value": "صوبو",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "صوبو",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "صوبو",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "صوبو",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "رياست",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "پوسٽل ڪوڊ",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "پوسٽل ڪوڊ",
   "provenance": "curated"
  },

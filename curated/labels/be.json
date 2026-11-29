@@ -31,6 +31,10 @@
     "value": "Горад",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Горад",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Горад з паштовым аддзяленнем",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Раён",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Раён",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Правінцыя",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Правінцыя",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Правінцыя",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Правінцыя",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Штат",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Паштовы індэкс",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Паштовы індэкс",
     "provenance": "chromium"
   },

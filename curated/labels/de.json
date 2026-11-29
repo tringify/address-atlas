@@ -12,8 +12,9 @@
     "provenance": "curated"
   },
   "fields.company": {
-    "value": "Organisation",
-    "provenance": "chromium"
+    "value": "Firma",
+    "provenance": "curated",
+    "checked": true
   },
   "fields.address1": {
     "value": "Adresse",
@@ -31,13 +32,20 @@
     "value": "Stadt",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Gemeinde",
+    "provenance": "curated",
+    "checked": true
+  },
   "city.post_town": {
-    "value": "Stadt",
-    "provenance": "chromium"
+    "value": "Ort",
+    "provenance": "curated",
+    "checked": true
   },
   "city.suburb": {
-    "value": "Vorort",
-    "provenance": "chromium"
+    "value": "Stadtteil",
+    "provenance": "curated",
+    "checked": true
   },
   "city.townland": {
     "value": "Townland",
@@ -55,17 +63,24 @@
     "value": "Stadtteil",
     "provenance": "chromium"
   },
+  "city.colonia": {
+    "value": "Stadtteil",
+    "provenance": "curated",
+    "checked": true
+  },
   "province.area": {
     "value": "Region",
     "provenance": "chromium"
   },
   "province.county": {
-    "value": "Landkreis",
-    "provenance": "chromium"
+    "value": "Kreis",
+    "provenance": "curated",
+    "checked": true
   },
   "province.department": {
-    "value": "Abteilung",
-    "provenance": "chromium"
+    "value": "Departamento",
+    "provenance": "curated",
+    "checked": true
   },
   "province.district": {
     "value": "Bezirk",
@@ -88,8 +103,9 @@
     "provenance": "chromium"
   },
   "province.parish": {
-    "value": "Gemeinde",
-    "provenance": "chromium"
+    "value": "Parish",
+    "provenance": "curated",
+    "checked": true
   },
   "province.prefecture": {
     "value": "Präfektur",
@@ -99,13 +115,34 @@
     "value": "Provinz",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Provinz",
+    "provenance": "curated",
+    "checked": true
+  },
+  "province.region": {
+    "value": "Region",
+    "provenance": "curated",
+    "checked": true
+  },
+  "province.governorate": {
+    "value": "Gouvernement",
+    "provenance": "curated",
+    "checked": true
+  },
   "province.state": {
-    "value": "Bundesstaat/-land",
-    "provenance": "chromium"
+    "value": "Bundesstaat",
+    "provenance": "curated",
+    "checked": true
   },
   "postal.postal": {
     "value": "Postleitzahl",
     "provenance": "chromium"
+  },
+  "postal.postcode": {
+    "value": "Postleitzahl",
+    "provenance": "curated",
+    "checked": true
   },
   "postal.zip": {
     "value": "Postleitzahl",

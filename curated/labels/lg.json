@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Luganda address-form terminology drafted without a native checkout-form reference."
  },
+ "city.commune": {
+  "value": "Ekibuga",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Luganda address-form terminology drafted without a native checkout-form reference."
+ },
  "city.post_town": {
   "value": "Ekibuga kya poosita",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Luganda address-form terminology drafted without a native checkout-form reference."
  },
  "city.neighborhood": {
+  "value": "Akatundu",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Luganda address-form terminology drafted without a native checkout-form reference."
+ },
+ "city.colonia": {
   "value": "Akatundu",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "Luganda address-form terminology drafted without a native checkout-form reference."
  },
+ "province.province_territory": {
+  "value": "Puloviinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Luganda address-form terminology drafted without a native checkout-form reference."
+ },
+ "province.region": {
+  "value": "Puloviinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Luganda address-form terminology drafted without a native checkout-form reference."
+ },
+ "province.governorate": {
+  "value": "Puloviinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Luganda address-form terminology drafted without a native checkout-form reference."
+ },
  "province.state": {
   "value": "Esitaati",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "Luganda address-form terminology drafted without a native checkout-form reference."
  },
  "postal.postal": {
+  "value": "Koodi ya poosita",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Luganda address-form terminology drafted without a native checkout-form reference."
+ },
+ "postal.postcode": {
   "value": "Koodi ya poosita",
   "provenance": "curated",
   "confidence": "low",

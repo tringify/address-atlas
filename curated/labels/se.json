@@ -34,6 +34,10 @@
   "value": "Gávpot",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Gávpot",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Poastabáiki",
   "provenance": "curated",
@@ -63,6 +67,10 @@
   "note": "Northern Sami; wording not verified against a Sami-language form"
  },
  "city.neighborhood": {
+  "value": "Gávpotoassi",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Gávpotoassi",
   "provenance": "curated"
  },
@@ -120,11 +128,33 @@
   "confidence": "low",
   "note": "Northern Sami; wording not verified against a Sami-language form"
  },
+ "province.province_territory": {
+  "value": "Provinsa",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Northern Sami; wording not verified against a Sami-language form"
+ },
+ "province.region": {
+  "value": "Provinsa",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Northern Sami; wording not verified against a Sami-language form"
+ },
+ "province.governorate": {
+  "value": "Provinsa",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Northern Sami; wording not verified against a Sami-language form"
+ },
  "province.state": {
   "value": "Stáhta",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Poastanummir",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Poastanummir",
   "provenance": "curated"
  },

@@ -33,6 +33,10 @@
   "value": "শহর",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "শহর",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "পোস্ট টাউন",
   "provenance": "chromium"
@@ -54,6 +58,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "খুব পরিচিত ক্ষেত্র",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "খুব পরিচিত ক্ষেত্র",
   "provenance": "chromium"
  },
@@ -101,11 +109,27 @@
   "value": "প্রদেশ",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "প্রদেশ",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "প্রদেশ",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "প্রদেশ",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "রাজ্য",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "পোস্টাল কোড",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "পোস্টাল কোড",
   "provenance": "chromium"
  },

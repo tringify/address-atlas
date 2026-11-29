@@ -33,6 +33,10 @@
   "value": "Tanàna",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Tanàna",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Tanàna paositra",
   "provenance": "curated"
@@ -55,6 +59,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Fokontany",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Fokontany",
   "provenance": "curated"
  },
@@ -104,11 +112,27 @@
   "value": "Faritany",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Faritany",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Faritany",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Faritany",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Fanjakana",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Kaody paositra",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kaody paositra",
   "provenance": "curated"
  },

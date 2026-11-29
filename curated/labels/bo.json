@@ -35,6 +35,10 @@
   "value": "གྲོང་ཁྱེར།",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "གྲོང་ཁྱེར།",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "སྦྲག་ཁང་གྲོང་ཁྱེར།",
   "provenance": "curated",
@@ -59,6 +63,12 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "སྡོད་ཁུལ།",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Approximate."
+ },
+ "city.colonia": {
   "value": "སྡོད་ཁུལ།",
   "provenance": "curated",
   "confidence": "low",
@@ -117,11 +127,27 @@
   "value": "ཞིང་ཆེན།",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "ཞིང་ཆེན།",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "ཞིང་ཆེན།",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "ཞིང་ཆེན།",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "མངའ་སྡེ།",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "སྦྲག་ཨང་།",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "སྦྲག་ཨང་།",
   "provenance": "curated"
  },

@@ -31,6 +31,10 @@
   "value": "Хот",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Хот",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Шуудангийн хот",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Хөрш",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Хөрш",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Аймаг",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Аймаг",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Аймаг",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Аймаг",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Муж",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Шуудангийн код",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Шуудангийн код",
   "provenance": "chromium"
  },

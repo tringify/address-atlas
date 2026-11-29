@@ -14,10 +14,11 @@ OVERRIDE_PATTERN = {"IN": r"[1-9]\d{2} ?\d{3}"}
 # a 5+4 form, SV dropped the "CP " sorting form).
 OVERRIDE_INSERT = {"KR": [], "SV": [], "MN": [{"after": 5, "char": "-", "only_when_length": [9]}]}
 
-CITY_KINDS = {"city", "post_town", "suburb", "district", "village_township", "townland", "neighborhood"}
+CITY_KINDS = {"city", "post_town", "suburb", "district", "village_township", "townland", "neighborhood",
+              "commune", "colonia"}
 PROVINCE_KINDS = {"area", "county", "department", "district", "do_si", "emirate", "island", "oblast",
-                  "parish", "prefecture", "province", "state"}
-POSTAL_KINDS = {"postal", "zip", "pin", "eircode"}
+                  "parish", "prefecture", "province", "state", "province_territory", "region", "governorate"}
+POSTAL_KINDS = {"postal", "zip", "pin", "eircode", "postcode"}
 TOKEN_FIELDS = {"N": ["first_name", "last_name"], "O": ["company"], "A": ["address1", "address2"],
                 "D": ["district"], "C": ["city"], "S": ["province_code"], "Z": ["postal_code"], "X": []}
 FIELDS = ["first_name", "last_name", "company", "address1", "address2", "district", "city",
@@ -192,7 +193,7 @@ def main():
             "envelope_latin": envelope_latin, "envelope_languages": native,
             "province_print": "code" if cc in PROVINCE_PRINT_CODE else "name",
             "city_kind": kind([(r.get("labels") or {}).get("city"), lv.get("locality_name_type")], CITY_KINDS, "city"),
-            "district_kind": kind([lv.get("sublocality_name_type")], CITY_KINDS, "suburb") if any("district" in row for row in lines) else None,
+            "district_kind": kind([(r.get("labels") or {}).get("district"), lv.get("sublocality_name_type")], CITY_KINDS, "suburb") if any("district" in row for row in lines) else None,
             "province": ({"kind": kind([(r.get("province") or {}).get("kind"), lv.get("state_name_type")], PROVINCE_KINDS, "province"),
                           "codes": [u["code"] for u in units]} if units else None),
             "postal": postal,

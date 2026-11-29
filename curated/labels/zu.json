@@ -33,6 +33,10 @@
   "value": "Idolobha",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Idolobha",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Idolobha leposi",
   "provenance": "chromium"
@@ -54,6 +58,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Indawo yasekhaya",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Indawo yasekhaya",
   "provenance": "chromium"
  },
@@ -101,11 +109,27 @@
   "value": "Isifunda",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Isifunda",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Isifunda",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Isifunda",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Izwe",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Ikhodi yeposi",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Ikhodi yeposi",
   "provenance": "chromium"
  },

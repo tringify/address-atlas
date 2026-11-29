@@ -43,6 +43,10 @@
   "value": "Kolo",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Kolo",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Kolo meili",
   "provenance": "curated",
@@ -72,6 +76,12 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Feituʻu kolo",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Tongan; Tonga has no postal codes and forms are usually in English, rendering not verified"
+ },
+ "city.colonia": {
   "value": "Feituʻu kolo",
   "provenance": "curated",
   "confidence": "low",
@@ -134,6 +144,24 @@
   "confidence": "low",
   "note": "Tongan; Tonga has no postal codes and forms are usually in English, rendering not verified"
  },
+ "province.province_territory": {
+  "value": "Vahefonua",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Tongan; Tonga has no postal codes and forms are usually in English, rendering not verified"
+ },
+ "province.region": {
+  "value": "Vahefonua",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Tongan; Tonga has no postal codes and forms are usually in English, rendering not verified"
+ },
+ "province.governorate": {
+  "value": "Vahefonua",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Tongan; Tonga has no postal codes and forms are usually in English, rendering not verified"
+ },
  "province.state": {
   "value": "Siteiti",
   "provenance": "curated",
@@ -141,6 +169,12 @@
   "note": "Tongan; Tonga has no postal codes and forms are usually in English, rendering not verified"
  },
  "postal.postal": {
+  "value": "Kouti meili",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Tongan; Tonga has no postal codes and forms are usually in English, rendering not verified"
+ },
+ "postal.postcode": {
   "value": "Kouti meili",
   "provenance": "curated",
   "confidence": "low",

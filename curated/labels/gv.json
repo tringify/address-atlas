@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
  },
+ "city.commune": {
+  "value": "Ard-valley",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
+ },
  "city.post_town": {
   "value": "Balley post",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
  },
  "city.neighborhood": {
+  "value": "Naboonys",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
+ },
+ "city.colonia": {
   "value": "Naboonys",
   "provenance": "curated",
   "confidence": "low",
@@ -149,6 +161,24 @@
   "confidence": "low",
   "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
  },
+ "province.province_territory": {
+  "value": "Coigee",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
+ },
+ "province.region": {
+  "value": "Coigee",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
+ },
+ "province.governorate": {
+  "value": "Coigee",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
+ },
  "province.state": {
   "value": "Steat",
   "provenance": "curated",
@@ -156,6 +186,12 @@
   "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
  },
  "postal.postal": {
+  "value": "Coad postagh",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Manx: very low-resource, no established e-commerce/postal form terminology found; best-effort translation, needs native review."
+ },
+ "postal.postcode": {
   "value": "Coad postagh",
   "provenance": "curated",
   "confidence": "low",

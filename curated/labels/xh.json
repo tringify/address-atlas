@@ -33,6 +33,10 @@
   "value": "Isixeko",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Isixeko",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Idolophu yeposi",
   "provenance": "curated",
@@ -58,6 +62,12 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Ummelwane",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Xhosa; South African forms are usually in English, wording not verified"
+ },
+ "city.colonia": {
   "value": "Ummelwane",
   "provenance": "curated",
   "confidence": "low",
@@ -115,12 +125,28 @@
   "value": "Iphondo",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Iphondo",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Iphondo",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Iphondo",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Umbuso",
   "provenance": "curated",
   "checked": true
  },
  "postal.postal": {
+  "value": "Ikhowudi yeposi",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Ikhowudi yeposi",
   "provenance": "curated"
  },

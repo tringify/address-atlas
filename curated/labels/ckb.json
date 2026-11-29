@@ -33,6 +33,10 @@
     "value": "شار",
     "provenance": "curated"
   },
+  "city.commune": {
+    "value": "شار",
+    "provenance": "curated"
+  },
   "city.post_town": {
     "value": "شاری پۆستە",
     "provenance": "curated"
@@ -56,6 +60,10 @@
     "provenance": "curated"
   },
   "city.neighborhood": {
+    "value": "گەڕەک",
+    "provenance": "curated"
+  },
+  "city.colonia": {
     "value": "گەڕەک",
     "provenance": "curated"
   },
@@ -112,11 +120,27 @@
     "value": "پارێزگا",
     "provenance": "curated"
   },
+  "province.province_territory": {
+    "value": "پارێزگا",
+    "provenance": "curated"
+  },
+  "province.region": {
+    "value": "پارێزگا",
+    "provenance": "curated"
+  },
+  "province.governorate": {
+    "value": "پارێزگا",
+    "provenance": "curated"
+  },
   "province.state": {
     "value": "ویلایەت",
     "provenance": "curated"
   },
   "postal.postal": {
+    "value": "کۆدی پۆستە",
+    "provenance": "curated"
+  },
+  "postal.postcode": {
     "value": "کۆدی پۆستە",
     "provenance": "curated"
   },

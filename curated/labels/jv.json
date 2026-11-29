@@ -31,6 +31,10 @@
   "value": "Kutha",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Kutha",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Kutha pos",
   "provenance": "curated"
@@ -56,6 +60,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Lingkungan",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Lingkungan",
   "provenance": "curated"
  },
@@ -105,11 +113,27 @@
   "value": "Provinsi",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provinsi",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provinsi",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provinsi",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Negara bagian",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Kode pos",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kode pos",
   "provenance": "curated"
  },

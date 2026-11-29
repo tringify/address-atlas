@@ -33,6 +33,10 @@
   "value": "Guta",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Guta",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Guta reposvo",
   "provenance": "curated",
@@ -62,6 +66,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Nharaunda",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Nharaunda",
   "provenance": "curated"
  },
@@ -119,6 +127,18 @@
   "value": "Purovhinzi",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Purovhinzi",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Purovhinzi",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Purovhinzi",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Sitete",
   "provenance": "curated",
@@ -126,6 +146,10 @@
   "note": "Shona; Zimbabwean forms are usually in English, term not verified against a Shona form"
  },
  "postal.postal": {
+  "value": "Kodhi yeposvo",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kodhi yeposvo",
   "provenance": "curated"
  },

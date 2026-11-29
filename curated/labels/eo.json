@@ -31,6 +31,10 @@
   "value": "Urbo",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Urbo",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Poŝta urbo",
   "provenance": "curated"
@@ -53,6 +57,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Kvartalo",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Kvartalo",
   "provenance": "curated"
  },
@@ -101,11 +109,27 @@
   "value": "Provinco",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provinco",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provinco",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provinco",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Ŝtato",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Poŝtkodo",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Poŝtkodo",
   "provenance": "curated"
  },

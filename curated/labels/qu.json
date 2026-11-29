@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Southern Quechua; no established Quechua e-commerce/postal terminology (forms in Peru/Bolivia are in Spanish); term coined from common vocabulary"
  },
+ "city.commune": {
+  "value": "Llaqta",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Southern Quechua; no established Quechua e-commerce/postal terminology (forms in Peru/Bolivia are in Spanish); term coined from common vocabulary"
+ },
  "city.post_town": {
   "value": "Chaski llaqta",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Spanish administrative term used in Peru"
  },
  "city.neighborhood": {
+  "value": "Barrio",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Spanish loan used in Quechua"
+ },
+ "city.colonia": {
   "value": "Barrio",
   "provenance": "curated",
   "confidence": "low",
@@ -143,6 +155,24 @@
   "confidence": "low",
   "note": "Southern Quechua; no established Quechua e-commerce/postal terminology (forms in Peru/Bolivia are in Spanish); term coined from common vocabulary"
  },
+ "province.province_territory": {
+  "value": "Pruwinsya",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Southern Quechua; no established Quechua e-commerce/postal terminology (forms in Peru/Bolivia are in Spanish); term coined from common vocabulary"
+ },
+ "province.region": {
+  "value": "Pruwinsya",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Southern Quechua; no established Quechua e-commerce/postal terminology (forms in Peru/Bolivia are in Spanish); term coined from common vocabulary"
+ },
+ "province.governorate": {
+  "value": "Pruwinsya",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Southern Quechua; no established Quechua e-commerce/postal terminology (forms in Peru/Bolivia are in Spanish); term coined from common vocabulary"
+ },
  "province.state": {
   "value": "Estado",
   "provenance": "curated",
@@ -150,6 +180,12 @@
   "note": "Spanish loan"
  },
  "postal.postal": {
+  "value": "Chaski yupay",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Southern Quechua; no established Quechua e-commerce/postal terminology (forms in Peru/Bolivia are in Spanish); term coined from common vocabulary"
+ },
+ "postal.postcode": {
   "value": "Chaski yupay",
   "provenance": "curated",
   "confidence": "low",

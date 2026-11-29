@@ -31,6 +31,10 @@
   "value": "Pilsēta",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Pilsēta",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Pilsēta",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Apkaime",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Apkaime",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Province",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Province",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Province",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Province",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Štats",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Pasta indekss",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Pasta indekss",
   "provenance": "chromium"
  },

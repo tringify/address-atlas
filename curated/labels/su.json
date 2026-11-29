@@ -31,6 +31,10 @@
   "value": "Kota",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Kota",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Kota pos",
   "provenance": "curated",
@@ -56,6 +60,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Lingkungan",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Lingkungan",
   "provenance": "curated"
  },
@@ -103,11 +111,27 @@
   "value": "Propinsi",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Propinsi",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Propinsi",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Propinsi",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Nagara bagian",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Kode pos",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kode pos",
   "provenance": "curated"
  },

@@ -47,6 +47,12 @@
     "confidence": "low",
     "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
   },
+  "city.commune": {
+    "value": "ГӀала",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
+  },
   "city.post_town": {
     "value": "Поштан гӀала",
     "provenance": "curated",
@@ -78,6 +84,12 @@
     "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
   },
   "city.neighborhood": {
+    "value": "Микрорайон",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
+  },
+  "city.colonia": {
     "value": "Микрорайон",
     "provenance": "curated",
     "confidence": "low",
@@ -149,6 +161,24 @@
     "confidence": "low",
     "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
   },
+  "province.province_territory": {
+    "value": "Провинци",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
+  },
+  "province.region": {
+    "value": "Провинци",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
+  },
+  "province.governorate": {
+    "value": "Провинци",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
+  },
   "province.state": {
     "value": "Штат",
     "provenance": "curated",
@@ -156,6 +186,12 @@
     "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
   },
   "postal.postal": {
+    "value": "Поштан индекс",
+    "provenance": "curated",
+    "confidence": "low",
+    "note": "Chechen: forms in Chechnya are normally in Russian; no established Chechen form terminology found; best-effort, needs native review."
+  },
+  "postal.postcode": {
     "value": "Поштан индекс",
     "provenance": "curated",
     "confidence": "low",

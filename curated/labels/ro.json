@@ -31,6 +31,10 @@
   "value": "Oraș",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Oraș",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Regiunea poștală",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Cartier",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Cartier",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Provincie",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Provincie",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Provincie",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Provincie",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Stat",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Cod poștal",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Cod poștal",
   "provenance": "chromium"
  },

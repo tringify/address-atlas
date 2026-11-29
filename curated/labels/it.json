@@ -12,12 +12,14 @@
   "provenance": "curated"
  },
  "fields.company": {
-  "value": "Organizzazione",
-  "provenance": "chromium"
+  "value": "Azienda",
+  "provenance": "curated",
+  "checked": true
  },
  "fields.address1": {
-  "value": "Via",
-  "provenance": "chromium"
+  "value": "Indirizzo",
+  "provenance": "curated",
+  "checked": true
  },
  "fields.phone": {
   "value": "Telefono",
@@ -31,13 +33,20 @@
   "value": "Città",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Comune",
+  "provenance": "curated",
+  "checked": true
+ },
  "city.post_town": {
-  "value": "Post Town",
-  "provenance": "chromium"
+  "value": "Località",
+  "provenance": "curated",
+  "checked": true
  },
  "city.suburb": {
-  "value": "Sobborgo",
-  "provenance": "chromium"
+  "value": "Quartiere",
+  "provenance": "curated",
+  "checked": true
  },
  "city.townland": {
   "value": "Townland",
@@ -48,12 +57,18 @@
   "provenance": "chromium"
  },
  "city.district": {
-  "value": "District",
-  "provenance": "chromium"
+  "value": "Distretto",
+  "provenance": "curated",
+  "checked": true
  },
  "city.neighborhood": {
   "value": "Quartiere",
   "provenance": "chromium"
+ },
+ "city.colonia": {
+  "value": "Quartiere",
+  "provenance": "curated",
+  "checked": true
  },
  "province.area": {
   "value": "Area",
@@ -68,8 +83,9 @@
   "provenance": "chromium"
  },
  "province.district": {
-  "value": "District",
-  "provenance": "chromium"
+  "value": "Distretto",
+  "provenance": "curated",
+  "checked": true
  },
  "province.do_si": {
   "value": "Do/Si",
@@ -99,6 +115,21 @@
   "value": "Provincia",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Provincia",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.region": {
+  "value": "Regione",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.governorate": {
+  "value": "Governatorato",
+  "provenance": "curated",
+  "checked": true
+ },
  "province.state": {
   "value": "Stato",
   "provenance": "chromium"
@@ -106,6 +137,11 @@
  "postal.postal": {
   "value": "Codice postale",
   "provenance": "chromium"
+ },
+ "postal.postcode": {
+  "value": "Codice postale",
+  "provenance": "curated",
+  "checked": true
  },
  "postal.zip": {
   "value": "Codice postale",

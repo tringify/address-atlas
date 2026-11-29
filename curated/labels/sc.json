@@ -31,6 +31,10 @@
   "value": "Tzitade",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Tzitade",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Tzitade postale",
   "provenance": "curated",
@@ -58,6 +62,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Bighinadu",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Bighinadu",
   "provenance": "curated"
  },
@@ -105,11 +113,27 @@
   "value": "Provìntzia",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provìntzia",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provìntzia",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provìntzia",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Istadu",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Còdighe postale",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Còdighe postale",
   "provenance": "curated"
  },

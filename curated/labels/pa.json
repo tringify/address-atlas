@@ -31,6 +31,10 @@
   "value": "ਸ਼ਹਿਰ",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "ਸ਼ਹਿਰ",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "ਪੋਸਟ ਟਾਊਨ",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "ਗਵਾਂਢ",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "ਗਵਾਂਢ",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "ਸੂਬਾ",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "ਸੂਬਾ",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "ਸੂਬਾ",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "ਸੂਬਾ",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "ਰਾਜ",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "ਡਾਕ ਕੋਡ",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "ਡਾਕ ਕੋਡ",
   "provenance": "chromium"
  },

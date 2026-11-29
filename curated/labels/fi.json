@@ -31,6 +31,10 @@
     "value": "Kaupunki",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Kaupunki",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Postitoimipaikka",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Naapurusto",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Naapurusto",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Provinssi",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Provinssi",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Provinssi",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Provinssi",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Osavaltio/alue",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Postinumero",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Postinumero",
     "provenance": "chromium"
   },

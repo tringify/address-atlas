@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
  },
+ "city.commune": {
+  "value": "ཁྲོམ་སྡེ།",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
+ },
  "city.post_town": {
   "value": "སྦྲག་ཁང་ཁྲོམ།",
   "provenance": "curated",
@@ -77,6 +83,12 @@
   "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
  },
  "city.neighborhood": {
+  "value": "ཁྱིམ་མཚེས།",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
+ },
+ "city.colonia": {
   "value": "ཁྱིམ་མཚེས།",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
  },
+ "province.province_territory": {
+  "value": "ཞིང་ཁམས།",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
+ },
+ "province.region": {
+  "value": "ཞིང་ཁམས།",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
+ },
+ "province.governorate": {
+  "value": "ཞིང་ཁམས།",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
+ },
  "province.state": {
   "value": "མངའ་སྡེ།",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
  },
  "postal.postal": {
+  "value": "སྦྲག་ཨང་།",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Dzongkha: Bhutanese e-commerce forms are normally in English; best-effort translation, needs native review."
+ },
+ "postal.postcode": {
   "value": "སྦྲག་ཨང་།",
   "provenance": "curated",
   "confidence": "low",

@@ -45,6 +45,12 @@
   "confidence": "low",
   "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
  },
+ "city.commune": {
+  "value": "Dëkk",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
+ },
  "city.post_town": {
   "value": "Dëkku post",
   "provenance": "curated",
@@ -76,6 +82,10 @@
   "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
  },
  "city.neighborhood": {
+  "value": "Gox",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Gox",
   "provenance": "curated"
  },
@@ -139,6 +149,24 @@
   "confidence": "low",
   "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
  },
+ "province.province_territory": {
+  "value": "Diiwaan",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
+ },
+ "province.region": {
+  "value": "Diiwaan",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
+ },
+ "province.governorate": {
+  "value": "Diiwaan",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
+ },
  "province.state": {
   "value": "Etaa",
   "provenance": "curated",
@@ -146,6 +174,12 @@
   "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
  },
  "postal.postal": {
+  "value": "Kodu post",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Wolof; forms in Senegal are in French, no established Wolof checkout terminology"
+ },
+ "postal.postcode": {
   "value": "Kodu post",
   "provenance": "curated",
   "confidence": "low",

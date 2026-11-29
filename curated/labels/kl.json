@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
  },
+ "city.commune": {
+  "value": "Illoqarfik",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
+ },
  "city.post_town": {
   "value": "Allakkeriviup illoqarfia",
   "provenance": "curated",
@@ -77,6 +83,12 @@
   "checked": true
  },
  "city.neighborhood": {
+  "value": "Illoqarfiup immikkoortua",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
+ },
+ "city.colonia": {
   "value": "Illoqarfiup immikkoortua",
   "provenance": "curated",
   "confidence": "low",
@@ -145,12 +157,36 @@
   "confidence": "low",
   "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
  },
+ "province.province_territory": {
+  "value": "Provinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
+ },
+ "province.region": {
+  "value": "Provinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
+ },
+ "province.governorate": {
+  "value": "Provinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
+ },
  "province.state": {
   "value": "Stati",
   "provenance": "curated",
   "checked": true
  },
  "postal.postal": {
+  "value": "Postnummeri",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kalaallisut forms in Greenland are mostly Danish/bilingual; drafted without a native checkout-form reference."
+ },
+ "postal.postcode": {
   "value": "Postnummeri",
   "provenance": "curated",
   "confidence": "low",

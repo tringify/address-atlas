@@ -31,6 +31,10 @@
     "value": "شهر",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "شهر",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "شهر مبدأ مرسوله",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "محله",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "محله",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "استان",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "استان",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "استان",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "استان",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "ایالت",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "کد پستی",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "کد پستی",
     "provenance": "chromium"
   },

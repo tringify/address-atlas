@@ -12,12 +12,14 @@
     "provenance": "curated"
   },
   "fields.company": {
-    "value": "Organización",
-    "provenance": "chromium"
+    "value": "Empresa",
+    "provenance": "curated",
+    "checked": true
   },
   "fields.address1": {
-    "value": "Dirección postal",
-    "provenance": "chromium"
+    "value": "Dirección",
+    "provenance": "curated",
+    "checked": true
   },
   "fields.phone": {
     "value": "Teléfono",
@@ -30,6 +32,11 @@
   "city.city": {
     "value": "Ciudad",
     "provenance": "chromium"
+  },
+  "city.commune": {
+    "value": "Comuna",
+    "provenance": "curated",
+    "checked": true
   },
   "city.post_town": {
     "value": "Localidad",
@@ -54,6 +61,11 @@
   "city.neighborhood": {
     "value": "Barrio",
     "provenance": "chromium"
+  },
+  "city.colonia": {
+    "value": "Colonia",
+    "provenance": "curated",
+    "checked": true
   },
   "province.area": {
     "value": "Área",
@@ -88,8 +100,9 @@
     "provenance": "chromium"
   },
   "province.parish": {
-    "value": "Municipio",
-    "provenance": "chromium"
+    "value": "Parroquia",
+    "provenance": "curated",
+    "checked": true
   },
   "province.prefecture": {
     "value": "Prefectura",
@@ -99,13 +112,34 @@
     "value": "Provincia",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Provincia",
+    "provenance": "curated",
+    "checked": true
+  },
+  "province.region": {
+    "value": "Región",
+    "provenance": "curated",
+    "checked": true
+  },
+  "province.governorate": {
+    "value": "Gobernación",
+    "provenance": "curated",
+    "checked": true
+  },
   "province.state": {
-    "value": "Estado/provincia",
-    "provenance": "chromium"
+    "value": "Estado",
+    "provenance": "curated",
+    "checked": true
   },
   "postal.postal": {
     "value": "Código postal",
     "provenance": "chromium"
+  },
+  "postal.postcode": {
+    "value": "Código postal",
+    "provenance": "curated",
+    "checked": true
   },
   "postal.zip": {
     "value": "Código postal",

@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
  },
+ "city.commune": {
+  "value": "Горæт",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
+ },
  "city.post_town": {
   "value": "Поштæйы горæт",
   "provenance": "curated",
@@ -77,6 +83,12 @@
   "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
  },
  "city.neighborhood": {
+  "value": "Сых",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
+ },
+ "city.colonia": {
   "value": "Сых",
   "provenance": "curated",
   "confidence": "low",
@@ -146,6 +158,24 @@
   "confidence": "low",
   "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
  },
+ "province.province_territory": {
+  "value": "Провинци",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
+ },
+ "province.region": {
+  "value": "Провинци",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
+ },
+ "province.governorate": {
+  "value": "Провинци",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
+ },
  "province.state": {
   "value": "Штат",
   "provenance": "curated",
@@ -153,6 +183,12 @@
   "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
  },
  "postal.postal": {
+  "value": "Поштæйы индекс",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Ossetian forms mostly use Russian; drafted without a native checkout-form reference."
+ },
+ "postal.postcode": {
   "value": "Поштæйы индекс",
   "provenance": "curated",
   "confidence": "low",

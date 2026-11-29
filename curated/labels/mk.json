@@ -31,6 +31,10 @@
   "value": "Град",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Град",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Поштенски број на град",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Соседство",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Соседство",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Провинција",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Провинција",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Провинција",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Провинција",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Држава",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Поштенски број",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Поштенски број",
   "provenance": "chromium"
  },

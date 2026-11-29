@@ -31,6 +31,10 @@
     "value": "Πόλη",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Πόλη",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Πόλη",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Γειτονιά",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Γειτονιά",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Διαμέρισμα",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Διαμέρισμα",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Διαμέρισμα",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Διαμέρισμα",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Πολιτεία",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Ταχυδρομικός κώδικας",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Ταχυδρομικός κώδικας",
     "provenance": "chromium"
   },

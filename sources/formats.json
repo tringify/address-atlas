@@ -305,7 +305,7 @@
   },
   "labels": {
    "city": "suburb",
-   "postal": "postal"
+   "postal": "postcode"
   },
   "sources": [
    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ausEn.pdf",
@@ -892,7 +892,7 @@
   },
   "province": {
    "named": true,
-   "kind": "province"
+   "kind": "province_territory"
   },
   "labels": {
    "city": "city",
@@ -1838,7 +1838,7 @@
   },
   "labels": {
    "city": "post_town",
-   "postal": "postal"
+   "postal": "postcode"
   },
   "sources": [
    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/gbrEn.pdf",
@@ -1935,7 +1935,7 @@
   },
   "labels": {
    "city": "post_town",
-   "postal": "postal"
+   "postal": "postcode"
   },
   "sources": [
    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ggyEn.pdf",
@@ -2509,7 +2509,7 @@
   },
   "labels": {
    "city": "post_town",
-   "postal": "postal"
+   "postal": "postcode"
   },
   "sources": [
    "https://www.iompost.com/tools-forms/postcode-finder/",
@@ -2688,7 +2688,7 @@
   },
   "labels": {
    "city": "parish",
-   "postal": "postal"
+   "postal": "postcode"
   },
   "sources": [
    "https://www.jerseypost.com/tools/postcode-address-finder/",
@@ -3037,7 +3037,7 @@
   },
   "province": {
    "named": true,
-   "kind": "region (oblys) / city of republican significance"
+   "kind": "region"
   },
   "labels": {
    "city": "city",
@@ -3812,7 +3812,8 @@
   },
   "labels": {
    "city": "city",
-   "postal": "postal"
+   "postal": "postal",
+   "district": "colonia"
   },
   "sources": [
    "https://www.correosdemexico.gob.mx/SSLServicios/ConsultaCP/Descarga.aspx"
@@ -4147,7 +4148,7 @@
   },
   "labels": {
    "city": "city",
-   "postal": "postal"
+   "postal": "postcode"
   },
   "sources": [
    "https://www.nzpost.co.nz/tools/address-postcode-finder",
@@ -4221,7 +4222,7 @@
   },
   "province": {
    "named": true,
-   "kind": "region (department)"
+   "kind": "region"
   },
   "labels": {
    "city": "district",
@@ -4584,7 +4585,7 @@
   },
   "province": {
    "named": true,
-   "kind": "county (județ)"
+   "kind": "county"
   },
   "labels": {
    "city": "city",

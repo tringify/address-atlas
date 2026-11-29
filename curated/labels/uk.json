@@ -31,6 +31,10 @@
   "value": "Місто",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Місто",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Місто",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Околиці",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Околиці",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Провінція",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Провінція",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Провінція",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Провінція",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Штат/провінція",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Поштовий код",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Поштовий код",
   "provenance": "chromium"
  },

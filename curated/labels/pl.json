@@ -31,6 +31,10 @@
   "value": "Miejscowość",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Miejscowość",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Poczta",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Dzielnica",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Dzielnica",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Prowincja",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Prowincja",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Prowincja",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Prowincja",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Stan",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "Kod pocztowy",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "Kod pocztowy",
   "provenance": "chromium"
  },

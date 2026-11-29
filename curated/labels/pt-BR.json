@@ -31,6 +31,10 @@
   "value": "Cidade",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "Cidade",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "Publicar cidade",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "Bairro",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "Bairro",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "Província",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "Província",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "Província",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "Província",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "Estado",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "CEP",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "CEP",
   "provenance": "chromium"
  },

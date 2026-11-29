@@ -31,6 +31,10 @@
     "value": "Dinas",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Dinas",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Tref Bost",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Cymdogaeth",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Cymdogaeth",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Talaith",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Talaith",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Talaith",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Talaith",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Talaith",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Côd Post",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Côd Post",
     "provenance": "chromium"
   },

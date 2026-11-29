@@ -33,6 +33,10 @@
   "value": "Umujyi",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Umujyi",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Umujyi w'iposita",
   "provenance": "curated",
@@ -60,6 +64,12 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Agace",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kinyarwanda; wording not verified against a Rwandan form"
+ },
+ "city.colonia": {
   "value": "Agace",
   "provenance": "curated",
   "confidence": "low",
@@ -118,11 +128,27 @@
   "value": "Intara",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Intara",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Intara",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Intara",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Leta",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Kode y'iposita",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kode y'iposita",
   "provenance": "curated"
  },

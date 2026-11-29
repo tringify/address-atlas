@@ -31,6 +31,10 @@
   "value": "നഗരം",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "നഗരം",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "പോസ്‌റ്റ് ഓഫീസ്",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "വിളിപ്പാടരികെയുള്ള സ്ഥലം",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "വിളിപ്പാടരികെയുള്ള സ്ഥലം",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "പ്രവിശ്യ",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "പ്രവിശ്യ",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "പ്രവിശ്യ",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "പ്രവിശ്യ",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "സ്റ്റേറ്റ്",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "തപാല്‍ കോഡ്",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "തപാല്‍ കോഡ്",
   "provenance": "chromium"
  },

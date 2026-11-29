@@ -31,6 +31,10 @@
   "value": "Baile mòr",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Baile mòr",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Baile puist",
   "provenance": "curated"
@@ -54,6 +58,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Nàbachd",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Nàbachd",
   "provenance": "curated"
  },
@@ -109,11 +117,30 @@
   "provenance": "curated",
   "checked": true
  },
+ "province.province_territory": {
+  "value": "Provinsa",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.region": {
+  "value": "Provinsa",
+  "provenance": "curated",
+  "checked": true
+ },
+ "province.governorate": {
+  "value": "Provinsa",
+  "provenance": "curated",
+  "checked": true
+ },
  "province.state": {
   "value": "Stàit",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Còd-puist",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Còd-puist",
   "provenance": "curated"
  },

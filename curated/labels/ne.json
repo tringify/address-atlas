@@ -31,6 +31,10 @@
   "value": "शहर",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "शहर",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "पोष्ट टाउन",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "छिमेक",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "छिमेक",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "प्रदेश",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "प्रदेश",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "प्रदेश",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "प्रदेश",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "राज्य",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "हुलाक कोड",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "हुलाक कोड",
   "provenance": "chromium"
  },

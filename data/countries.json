@@ -826,7 +826,7 @@
    ],
    "input_mode": "numeric",
    "insert": [],
-   "kind": "postal",
+   "kind": "postcode",
    "max_length": 4,
    "pattern": "\\d{4}",
    "prefix": null,
@@ -2333,7 +2333,7 @@
     "CA-SK",
     "CA-YT"
    ],
-   "kind": "province"
+   "kind": "province_territory"
   },
   "province_print": "code",
   "required": [
@@ -2719,7 +2719,7 @@
   "uppercase": []
  },
  "CL": {
-  "city_kind": "city",
+  "city_kind": "commune",
   "district_kind": null,
   "envelope": [
    "{first_name} {last_name}",
@@ -2790,7 +2790,7 @@
     "CL-TA",
     "CL-VS"
    ],
-   "kind": "province"
+   "kind": "region"
   },
   "province_print": "name",
   "required": [
@@ -4084,7 +4084,7 @@
     "EG-SUZ",
     "EG-WAD"
    ],
-   "kind": "province"
+   "kind": "governorate"
   },
   "province_print": "name",
   "required": [
@@ -4860,7 +4860,7 @@
      "only_when_match": "^BFPO"
     }
    ],
-   "kind": "postal",
+   "kind": "postcode",
    "max_length": 8,
    "pattern": "GIR ?0AA|(?:(?:AB|AL|B|BA|BB|BD|BF|BH|BL|BN|BR|BS|BT|BX|CA|CB|CF|CH|CM|CO|CR|CT|CV|CW|DA|DD|DE|DG|DH|DL|DN|DT|DY|E|EC|EH|EN|EX|FK|FY|G|GL|GY|GU|HA|HD|HG|HP|HR|HS|HU|HX|IG|IM|IP|IV|JE|KA|KT|KW|KY|L|LA|LD|LE|LL|LN|LS|LU|M|ME|MK|ML|N|NE|NG|NN|NP|NR|NW|OL|OX|PA|PE|PH|PL|PO|PR|RG|RH|RM|S|SA|SE|SG|SK|SL|SM|SN|SO|SP|SR|SS|ST|SW|SY|TA|TD|TF|TN|TQ|TR|TS|TW|UB|W|WA|WC|WD|WF|WN|WR|WS|WV|YO|ZE)(?:\\d[\\dA-Z]? ?\\d[ABD-HJLN-UW-Z]{2}))|BFPO ?\\d{1,4}",
    "prefix": null,
@@ -5100,7 +5100,7 @@
      "only_when_match": "^BFPO"
     }
    ],
-   "kind": "postal",
+   "kind": "postcode",
    "max_length": 8,
    "pattern": "GY\\d[\\dA-Z]? ?\\d[ABD-HJLN-UW-Z]{2}",
    "prefix": null,
@@ -5193,7 +5193,7 @@
     "GH-WN",
     "GH-WP"
    ],
-   "kind": "province"
+   "kind": "region"
   },
   "province_print": "name",
   "required": [
@@ -6646,7 +6646,7 @@
      "only_when_match": "^BFPO"
     }
    ],
-   "kind": "postal",
+   "kind": "postcode",
    "max_length": 8,
    "pattern": "IM\\d[\\dA-Z]? ?\\d[ABD-HJLN-UW-Z]{2}",
    "prefix": null,
@@ -6918,7 +6918,7 @@
     "IQ-SU",
     "IQ-WA"
    ],
-   "kind": "province"
+   "kind": "governorate"
   },
   "province_print": "name",
   "required": [
@@ -7323,7 +7323,7 @@
      "only_when_match": "^BFPO"
     }
    ],
-   "kind": "postal",
+   "kind": "postcode",
    "max_length": 7,
    "pattern": "JE\\d[\\dA-Z]? ?\\d[ABD-HJLN-UW-Z]{2}",
    "prefix": null,
@@ -8324,7 +8324,7 @@
     "KZ-75",
     "KZ-79"
    ],
-   "kind": "province"
+   "kind": "region"
   },
   "province_print": "name",
   "required": [
@@ -10233,7 +10233,7 @@
  },
  "MX": {
   "city_kind": "city",
-  "district_kind": "neighborhood",
+  "district_kind": "colonia",
   "envelope": [
    "{first_name} {last_name}",
    "{company}",
@@ -11269,7 +11269,7 @@
    ],
    "input_mode": "numeric",
    "insert": [],
-   "kind": "postal",
+   "kind": "postcode",
    "max_length": 4,
    "pattern": "\\d{4}",
    "prefix": null,
@@ -11516,7 +11516,7 @@
     "PE-TUM",
     "PE-UCA"
    ],
-   "kind": "province"
+   "kind": "region"
   },
   "province_print": "name",
   "required": [
@@ -12665,7 +12665,7 @@
     "RO-VN",
     "RO-VS"
    ],
-   "kind": "province"
+   "kind": "county"
   },
   "province_print": "name",
   "required": [
@@ -13786,7 +13786,7 @@
     "SO-TO",
     "SO-WO"
    ],
-   "kind": "province"
+   "kind": "region"
   },
   "province_print": "name",
   "required": [
@@ -15358,7 +15358,7 @@
     "TZ-30",
     "TZ-31"
    ],
-   "kind": "province"
+   "kind": "region"
   },
   "province_print": "name",
   "required": [
@@ -15893,7 +15893,7 @@
     "UZ-TO",
     "UZ-XO"
    ],
-   "kind": "province"
+   "kind": "region"
   },
   "province_print": "name",
   "required": [

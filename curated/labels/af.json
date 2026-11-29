@@ -31,6 +31,10 @@
     "value": "Stad",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Stad",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Posdorp",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Buurt",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Buurt",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Provinsie",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Provinsie",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Provinsie",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Provinsie",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Deelstaat",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Poskode",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Poskode",
     "provenance": "chromium"
   },

@@ -31,6 +31,10 @@
   "value": "市区町村",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "市区町村",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "町（post town）",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "周辺エリア",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "周辺エリア",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "都道府県",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "都道府県",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "都道府県",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "都道府県",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "都道府県 / 州",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "郵便番号",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "郵便番号",
   "provenance": "chromium"
  },

@@ -31,6 +31,10 @@
     "value": "Citate",
     "provenance": "curated"
   },
+  "city.commune": {
+    "value": "Citate",
+    "provenance": "curated"
+  },
   "city.post_town": {
     "value": "Citate postal",
     "provenance": "curated"
@@ -54,6 +58,10 @@
     "provenance": "curated"
   },
   "city.neighborhood": {
+    "value": "Vicinato",
+    "provenance": "curated"
+  },
+  "city.colonia": {
     "value": "Vicinato",
     "provenance": "curated"
   },
@@ -102,11 +110,27 @@
     "value": "Provincia",
     "provenance": "curated"
   },
+  "province.province_territory": {
+    "value": "Provincia",
+    "provenance": "curated"
+  },
+  "province.region": {
+    "value": "Provincia",
+    "provenance": "curated"
+  },
+  "province.governorate": {
+    "value": "Provincia",
+    "provenance": "curated"
+  },
   "province.state": {
     "value": "Stato",
     "provenance": "curated"
   },
   "postal.postal": {
+    "value": "Codice postal",
+    "provenance": "curated"
+  },
+  "postal.postcode": {
     "value": "Codice postal",
     "provenance": "curated"
   },

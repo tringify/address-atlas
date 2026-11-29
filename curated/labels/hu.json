@@ -31,6 +31,10 @@
     "value": "Település",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Település",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Város",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Környék",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Környék",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Tartomány",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Tartomány",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Tartomány",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Tartomány",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Állam",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Irányítószám",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Irányítószám",
     "provenance": "chromium"
   },

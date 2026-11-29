@@ -31,6 +31,10 @@
   "value": "Kêr",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Kêr",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Kêr bost",
   "provenance": "curated"
@@ -55,6 +59,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Karter",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Karter",
   "provenance": "curated"
  },
@@ -105,11 +113,27 @@
   "value": "Proviñs",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Proviñs",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Proviñs",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Proviñs",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Stad",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Kod-post",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kod-post",
   "provenance": "curated"
  },

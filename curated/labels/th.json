@@ -31,6 +31,10 @@
   "value": "อำเภอ/เมือง",
   "provenance": "chromium"
  },
+ "city.commune": {
+  "value": "อำเภอ/เมือง",
+  "provenance": "chromium"
+ },
  "city.post_town": {
   "value": "เมืองตามเขตไปรษณีย์",
   "provenance": "chromium"
@@ -52,6 +56,10 @@
   "provenance": "chromium"
  },
  "city.neighborhood": {
+  "value": "ย่านใกล้เคียง",
+  "provenance": "chromium"
+ },
+ "city.colonia": {
   "value": "ย่านใกล้เคียง",
   "provenance": "chromium"
  },
@@ -99,11 +107,27 @@
   "value": "จังหวัด",
   "provenance": "chromium"
  },
+ "province.province_territory": {
+  "value": "จังหวัด",
+  "provenance": "chromium"
+ },
+ "province.region": {
+  "value": "จังหวัด",
+  "provenance": "chromium"
+ },
+ "province.governorate": {
+  "value": "จังหวัด",
+  "provenance": "chromium"
+ },
  "province.state": {
   "value": "จังหวัด/รัฐ",
   "provenance": "chromium"
  },
  "postal.postal": {
+  "value": "รหัสไปรษณีย์",
+  "provenance": "chromium"
+ },
+ "postal.postcode": {
   "value": "รหัสไปรษณีย์",
   "provenance": "chromium"
  },

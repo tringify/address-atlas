@@ -2049,6 +2049,8 @@
  ],
  "kinds": [
   "city.city",
+  "city.colonia",
+  "city.commune",
   "city.district",
   "city.neighborhood",
   "city.post_town",
@@ -2058,6 +2060,7 @@
   "postal.eircode",
   "postal.pin",
   "postal.postal",
+  "postal.postcode",
   "postal.zip",
   "province.area",
   "province.county",
@@ -2065,11 +2068,14 @@
   "province.district",
   "province.do_si",
   "province.emirate",
+  "province.governorate",
   "province.island",
   "province.oblast",
   "province.parish",
   "province.prefecture",
   "province.province",
+  "province.province_territory",
+  "province.region",
   "province.state"
  ]
 }

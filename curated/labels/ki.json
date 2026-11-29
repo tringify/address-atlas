@@ -47,6 +47,12 @@
   "confidence": "low",
   "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
  },
+ "city.commune": {
+  "value": "Taũni",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
  "city.post_town": {
   "value": "Taũni ya posta",
   "provenance": "curated",
@@ -78,6 +84,12 @@
   "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
  },
  "city.neighborhood": {
+  "value": "Matũũra ma hakuhĩ",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "city.colonia": {
   "value": "Matũũra ma hakuhĩ",
   "provenance": "curated",
   "confidence": "low",
@@ -147,6 +159,24 @@
   "confidence": "low",
   "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
  },
+ "province.province_territory": {
+  "value": "Purovinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "province.region": {
+  "value": "Purovinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "province.governorate": {
+  "value": "Purovinsi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
  "province.state": {
   "value": "Steti",
   "provenance": "curated",
@@ -154,6 +184,12 @@
   "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
  },
  "postal.postal": {
+  "value": "Nambari ya posta",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "Kikuyu address-form terminology is not standardized; drafted without a native checkout-form reference."
+ },
+ "postal.postcode": {
   "value": "Nambari ya posta",
   "provenance": "curated",
   "confidence": "low",

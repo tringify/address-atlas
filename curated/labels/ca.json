@@ -31,6 +31,10 @@
     "value": "Ciutat",
     "provenance": "chromium"
   },
+  "city.commune": {
+    "value": "Ciutat",
+    "provenance": "chromium"
+  },
   "city.post_town": {
     "value": "Oficina postal",
     "provenance": "chromium"
@@ -52,6 +56,10 @@
     "provenance": "chromium"
   },
   "city.neighborhood": {
+    "value": "Veïnat",
+    "provenance": "chromium"
+  },
+  "city.colonia": {
     "value": "Veïnat",
     "provenance": "chromium"
   },
@@ -99,11 +107,27 @@
     "value": "Província",
     "provenance": "chromium"
   },
+  "province.province_territory": {
+    "value": "Província",
+    "provenance": "chromium"
+  },
+  "province.region": {
+    "value": "Província",
+    "provenance": "chromium"
+  },
+  "province.governorate": {
+    "value": "Província",
+    "provenance": "chromium"
+  },
   "province.state": {
     "value": "Estat",
     "provenance": "chromium"
   },
   "postal.postal": {
+    "value": "Codi postal",
+    "provenance": "chromium"
+  },
+  "postal.postcode": {
     "value": "Codi postal",
     "provenance": "chromium"
   },

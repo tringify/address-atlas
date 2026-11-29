@@ -33,6 +33,10 @@
   "value": "Stêd",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Stêd",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Poststêd",
   "provenance": "curated"
@@ -55,6 +59,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Buert",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Buert",
   "provenance": "curated"
  },
@@ -103,11 +111,27 @@
   "value": "Provinsje",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provinsje",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provinsje",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provinsje",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Steat",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Postkoade",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Postkoade",
   "provenance": "curated"
  },

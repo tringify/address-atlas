@@ -31,6 +31,10 @@
   "value": "Belt",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Belt",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Lokalità",
   "provenance": "curated"
@@ -53,6 +57,12 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Inħawi",
+  "provenance": "curated",
+  "confidence": "low",
+  "note": "\"Inħawi\" (area/surroundings); no fixed form term."
+ },
+ "city.colonia": {
   "value": "Inħawi",
   "provenance": "curated",
   "confidence": "low",
@@ -102,11 +112,27 @@
   "value": "Provinċja",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provinċja",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provinċja",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provinċja",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Stat",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Kodiċi postali",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Kodiċi postali",
   "provenance": "curated"
  },

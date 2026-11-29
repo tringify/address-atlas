@@ -31,6 +31,10 @@
   "value": "Stad",
   "provenance": "curated"
  },
+ "city.commune": {
+  "value": "Stad",
+  "provenance": "curated"
+ },
  "city.post_town": {
   "value": "Uertschaft",
   "provenance": "curated",
@@ -56,6 +60,10 @@
   "provenance": "curated"
  },
  "city.neighborhood": {
+  "value": "Quartier",
+  "provenance": "curated"
+ },
+ "city.colonia": {
   "value": "Quartier",
   "provenance": "curated"
  },
@@ -107,11 +115,27 @@
   "value": "Provënz",
   "provenance": "curated"
  },
+ "province.province_territory": {
+  "value": "Provënz",
+  "provenance": "curated"
+ },
+ "province.region": {
+  "value": "Provënz",
+  "provenance": "curated"
+ },
+ "province.governorate": {
+  "value": "Provënz",
+  "provenance": "curated"
+ },
  "province.state": {
   "value": "Staat/Bundesland",
   "provenance": "curated"
  },
  "postal.postal": {
+  "value": "Postleitzuel",
+  "provenance": "curated"
+ },
+ "postal.postcode": {
   "value": "Postleitzuel",
   "provenance": "curated"
  },
