@@ -113,8 +113,9 @@
   "provenance": "chromium"
  },
  "postal.pin": {
-  "value": "Code d'accès",
-  "provenance": "chromium"
+  "value": "Code PIN",
+  "provenance": "curated",
+  "checked": true
  },
  "postal.eircode": {
   "value": "Eircode",
