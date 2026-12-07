@@ -160,7 +160,10 @@ def main():
                     got = postal_format(rule, e, pattern)
                     if not re.fullmatch(pattern, got, re.I):
                         err(f"{cc}: example {e!r} -> {got!r} fails pattern")
-                    examples.append(got)
+                    # Two source examples can normalize to one value (AI-2640
+                    # and 2640); list each value once.
+                    if got not in examples:
+                        examples.append(got)
                 if not examples:
                     err(f"{cc}: postcode without examples")
                 lv_zip = (r.get("labels") or {}).get("postal")
