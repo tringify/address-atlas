@@ -1,7 +1,8 @@
 //go:build ignore
 
-// Checks every country's examples normalise to themselves and every language
-// has every name. Run: go run atlas_check.go
+// Checks every country's examples normalise to themselves, every
+// country with postal code provinces finds one, and every language has every
+// name. Run: go run atlas_check.go
 package main
 
 import (
@@ -37,6 +38,19 @@ func main() {
 					}
 				}
 			}
+		}
+	}
+	for _, cc := range atlas.PostalProvinceCountries() {
+		c, _ := atlas.Get(cc)
+		known := 0
+		for _, e := range c.Postal.Examples {
+			if _, ok := atlas.ProvincesForPostal(cc, e); ok {
+				known++
+			}
+		}
+		if known == 0 {
+			fmt.Println(cc, "no example has a province")
+			bad++
 		}
 	}
 	if bad > 0 {

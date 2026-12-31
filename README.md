@@ -8,6 +8,10 @@ every country, in one dataset with Go and TypeScript packages.
 - **Postal codes**: pattern, real examples (use the first as a placeholder),
   and the rule that turns what people type into the standard form
   (`sw1a1aa` → `SW1A 1AA`, `1000001` → `100-0001`, `941051234` → `94105-1234`).
+  Full-width characters, `〒` and a country sign are understood too
+  (`〒１００－０００１` → `100-0001`, `D-10115` → `10115`).
+- **Province of a postal code**: for 40 countries, the provinces a code can
+  belong to (`95014` → `US-CA`).
 - **Provinces**: ISO 3166-2 codes for every country whose addresses name a
   state, province or prefecture. Retired codes stay valid as aliases.
 - **139 languages**: field labels (“PIN code”, “Postcode”, “Prefecture”),
@@ -37,6 +41,10 @@ import atlas "github.com/tringify/address-atlas"
 gb, _ := atlas.Get("GB")
 code, err := gb.NormalizePostal("sw1a1aa") // "SW1A 1AA"
 
+atlas.ProvincesForPostal("US", "95014") // [US-CA], true
+atlas.ProvincesForPostal("US", "42223") // [US-KY US-TN], true: crosses the border
+atlas.ProvincesForPostal("DE", "10115") // nil, false: no data, so say nothing
+
 l, _ := atlas.LocaleFor("de")
 lines, _ := atlas.Format(atlas.Address{
 	FirstName: "Asha", LastName: "Rao", Address1: "12 MG Road", City: "Mumbai",
@@ -52,10 +60,11 @@ npm install address-atlas
 ```
 
 ```ts
-import { getCountry, normalizePostal, postalPlaceholder, loadLocale, formatAddress } from "address-atlas";
+import { getCountry, normalizePostal, postalPlaceholder, provincesForPostal, loadLocale, formatAddress } from "address-atlas";
 
 normalizePostal("NL", "1234ab");   // "1234 AB"
 postalPlaceholder("CA");           // "H3Z 2Y7"
+provincesForPostal("US", "95014"); // { codes: ["US-CA"], known: true }
 getCountry("JP").layout;           // form rows in Japanese order
 
 const fr = await loadLocale("fr", (l) => import(`address-atlas/i18n/${l}.json`).then((m) => m.default));
@@ -90,6 +99,31 @@ established form to follow; these are best-effort and not yet reviewed by
 native speakers, and are marked `"confidence": "low"` with a note in
 `curated/`. `provenance` in each language file says where every value came
 from. Sources and licences are listed in `NOTICE`.
+
+### Provinces of postal codes
+
+`postalProvinceCountries()` lists the countries covered. A code that crosses a
+border returns every province, most likely first, and a code no source lists
+returns the provinces of its closest neighbours. Use it to fill in or question
+a province, never to refuse an address: new codes appear before any list has
+them.
+
+The ranges come from Google's address metadata, [GeoNames](https://www.geonames.org)
+postal codes (CC BY 4.0), Japan Post and the US Census Bureau, corrected from
+the postal operators' own rules. Every decision per country, with its reason
+and source, is in `curated/postal-provinces.json`.
+`tools/postal_provinces.py` downloads the pinned files, checks their
+checksums and writes `sources/postal-provinces/ranges.tsv`, which is all
+`tools/build.py` needs. GeoNames codes are mapped to ISO 3166-2 in
+`sources/postal-provinces/geonames-admin.tsv`; the tool stops when GeoNames
+adds, drops or renames one, and when a row disagrees with the result.
+
+Countries with provinces and postal codes that are not covered: India (not yet
+compared with India Post's own PIN code directory), Ireland (routing keys
+ignore county borders), Palau (two codes for sixteen states), Nigeria (new codes
+since October 2026), and Afghanistan, Barbados, Cape Verde, Egypt, Ghana, Iran,
+Iraq, Kazakhstan, Myanmar, Papua New Guinea, Turkmenistan, Tuvalu and
+Venezuela, for which no reliable published list was found.
 
 A weekly job (`tools/watch.py`) compares Google's live address metadata with
 the snapshot in `sources/google-live/`, and checks whether iso-codes or CLDR

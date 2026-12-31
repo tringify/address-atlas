@@ -6,7 +6,7 @@ import json, pathlib, sys, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 GOOGLE = "https://chromium-i18n.appspot.com/ssl-address/data/{}"
-FIELDS = ("fmt", "require", "upper", "zip", "zipex", "sub_isoids", "sub_keys",
+FIELDS = ("fmt", "require", "upper", "zip", "zipex", "sub_isoids", "sub_keys", "sub_zips",
           "state_name_type", "locality_name_type", "zip_name_type", "sublocality_name_type")
 
 

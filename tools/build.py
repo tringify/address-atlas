@@ -39,6 +39,12 @@ def strip_marks(s):
 PROVINCE_PRINT_CODE = {"AU", "BR", "CA", "IT", "US"}
 
 
+# Letters people write before a code on mail between countries: the signs once
+# used for this (D-10115, F-75001), beside the ISO code every country accepts.
+MAIL_SIGNS = {"AT": ["A"], "BE": ["B"], "DE": ["D"], "ES": ["E"], "FI": ["FIN"], "FR": ["F"], "HU": ["H"],
+              "IT": ["I"], "LI": ["FL"], "LU": ["L"], "NO": ["N"], "PT": ["P"], "SE": ["S"], "SI": ["SLO"]}
+
+
 def load(p): return json.loads((ROOT / p).read_text())
 
 
@@ -101,6 +107,56 @@ def postal_format(rule, typed, pattern):
     if pre and pre.get("strip_if_typed") and not re.fullmatch(pattern, out, re.I):
         t = "".join(c for c in pre["text"] if c not in rule["strip"]).lower()
         if compact.lower().startswith(t): out = apply(compact[len(t):])
+    return out
+
+
+def pack_postal_provinces(countries):
+    """Turn sources/postal-provinces/ranges.tsv into data/postal_provinces.json.
+
+    Per country: key, the number of leading characters of a code (without
+    separators) that decide; sets, the province lists; and starts, one record
+    per range in order: the first key, then two base 36 digits naming the set,
+    00 where nothing is known. The range of a code is the last record whose key
+    is not greater, so a lookup is a binary search in one string.
+    """
+    digits = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    rows = {}
+    for line in (ROOT / "sources/postal-provinces/ranges.tsv").read_text().splitlines():
+        if not line.startswith("#"):
+            cc, first, last, codes = line.split("\t")
+            rows.setdefault(cc, []).append((first, last, codes))
+
+    def after(key):
+        i = len(key) - 1
+        while i >= 0 and key[i] == "Z": i -= 1
+        if i < 0: return None
+        return key[:i] + digits[digits.index(key[i]) + 1] + "0" * (len(key) - 1 - i)
+
+    def next_key(key):  # the key after it among keys written in digits only
+        return str(int(key) + 1).zfill(len(key)) if key.isdigit() else after(key)
+
+    out = {}
+    for cc, rr in rows.items():
+        n = len(rr[0][0])
+        allowed = set(((countries.get(cc) or {}).get("province") or {}).get("codes", []))
+        sets, starts, free = [], [], None
+        for first, last, codes in rr:
+            if len(first) != n or len(last) != n or last < first or (starts and first <= starts[-1][0] and free != first):
+                err(f"{cc}: postal range {first}-{last} is out of order")
+            for c in codes.split():
+                if c not in allowed:
+                    err(f"{cc}: postal range {first}-{last} names {c}, not one of its provinces")
+            if free and free < first:
+                starts.append((free, 0))
+            if codes not in sets:
+                sets.append(codes)
+            starts.append((first, sets.index(codes) + 1))
+            free = next_key(last)
+        if free and len(free) == n:
+            starts.append((free, 0))
+        if len(sets) >= 36 * 36:
+            err(f"{cc}: too many province sets")
+        out[cc] = {"key": n, "sets": sets, "starts": "".join(k + digits[i // 36] + digits[i % 36] for k, i in starts)}
     return out
 
 
@@ -175,6 +231,9 @@ def main():
                     "strip": rule["strip"], "insert": rule["insert"],
                     "prefix": ({"text": rule["prefix"]["text"], "required": rule["prefix"]["status"] == "required"}
                                if rule.get("prefix") else None),
+                    "typed_prefixes": sorted({cc, *MAIL_SIGNS.get(cc, []),
+                                              *([re.sub(r"[ .-]", "", rule["prefix"]["text"])] if rule.get("prefix") else [])},
+                                             key=lambda x: (-len(x), x)),
                     "max_length": max(len(e) for e in examples) if examples else 0,
                     "input_mode": "numeric" if re.fullmatch(r"[\\d{},? \-\[\]()|]+", pattern.replace("\\d", "")) or set(re.sub(r"\\d|[{}0-9,?() \-\[\]|]", "", pattern)) == set() else "text",
                 }
@@ -250,6 +309,8 @@ def main():
                 pn[code] = p["latin"]; prov_["provinces." + code] = "official"
         i18n[lang] = {"labels": labels, "countries": names, "provinces": pn, "provenance": prov_}
 
+    postal_provinces = pack_postal_provinces(countries)
+
     if errors:
         print("\n".join(errors), file=sys.stderr)
         print(f"{len(errors)} errors", file=sys.stderr)
@@ -269,6 +330,7 @@ def main():
     OUT.mkdir(exist_ok=True); (OUT / "i18n").mkdir(exist_ok=True)
     (OUT / "countries.json").write_text(json.dumps(countries, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     (OUT / "provinces.json").write_text(json.dumps(provinces, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    (OUT / "postal_provinces.json").write_text(json.dumps(postal_provinces, indent=1, sort_keys=True) + "\n")
     for lang, d in i18n.items():
         (OUT / f"i18n/{lang}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     (OUT / "languages.json").write_text(json.dumps(sorted(i18n)) + "\n")

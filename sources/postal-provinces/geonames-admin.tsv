@@ -1,0 +1,1063 @@
+# country	GeoNames admin code	GeoNames name	ISO 3166-2 ("-": not used)	note
+AM	01	Aragatsotn	AM-AG
+AM	02	Ararat	AM-AR
+AM	03	Armavir	AM-AV
+AM	04	Gegharkunik	AM-GR
+AM	05	Kotayk	AM-KT
+AM	06	Lori	AM-LO
+AM	07	Shirak	AM-SH
+AM	08	Syunik	AM-SU
+AM	09	Tavush	AM-TV
+AM	10	Vayots Dzor	AM-VD
+AM	11	Yerevan	AM-ER
+AU	ACT	Australian Capital Territory	AU-ACT
+AU	NSW	New South Wales	AU-NSW
+AU	NT	Northern Territory	AU-NT
+AU	QLD	Queensland	AU-QLD
+AU	SA	South Australia	AU-SA
+AU	TAS	Tasmania	AU-TAS
+AU	VIC	Victoria	AU-VIC
+AU	WA	Western Australia	AU-WA
+BR	01	Acre	BR-AC
+BR	02	Alagoas	BR-AL
+BR	03	Amapa	BR-AP
+BR	04	Amazonas	BR-AM
+BR	05	Bahia	BR-BA
+BR	06	Ceara	BR-CE
+BR	07	Distrito Federal	BR-DF
+BR	08	Espirito Santo	BR-ES
+BR	11	Mato Grosso do Sul	BR-MS
+BR	13	Maranhao	BR-MA
+BR	14	Mato Grosso	BR-MT
+BR	15	Minas Gerais	BR-MG
+BR	16	Para	BR-PA
+BR	17	Paraiba	BR-PB
+BR	18	Parana	BR-PR
+BR	20	Piaui	BR-PI
+BR	21	Rio de Janeiro	BR-RJ
+BR	22	Rio Grande do Norte	BR-RN
+BR	23	Rio Grande do Sul	BR-RS
+BR	24	Rondonia	BR-RO
+BR	25	Roraima	BR-RR
+BR	26	Santa Catarina	BR-SC
+BR	27	Sao Paulo	BR-SP
+BR	28	Sergipe	BR-SE
+BR	29	Goias	BR-GO
+BR	30	Pernambuco	BR-PE
+BR	31	Tocantins	BR-TO
+BY			-	one row without a region
+BY	01	Brest	BY-BR
+BY	02	Gomel	BY-HO
+BY	03	Grodno	BY-HR
+BY	04	Minsk	BY-HM
+BY	05	Minsk	BY-MI
+BY	06	Moghilev	BY-MA
+BY	07	Vitebsk	BY-VI
+CA	AB	Alberta	CA-AB
+CA	BC	British Columbia	CA-BC
+CA	MB	Manitoba	CA-MB
+CA	NB	New Brunswick	CA-NB
+CA	NL	Newfoundland and Labrador	CA-NL
+CA	NS	Nova Scotia	CA-NS
+CA	NT	Northwest Territory	CA-NT
+CA	NU	Nunavut Territory	CA-NU
+CA	ON	Ontario	CA-ON
+CA	PE	Prince Edward Island	CA-PE
+CA	QC	Quebec	CA-QC
+CA	SK	Saskatchewan	CA-SK
+CA	YT	Yukon	CA-YT
+CL	01	Región de Valparaíso	CL-VS
+CL	02	Región Aysén	CL-AI
+CL	03	Región de Antofagasta	CL-AN
+CL	04	Región de la Araucanía	CL-AR
+CL	05	Región de Atacama	CL-AT
+CL	06	Región del Biobío	CL-BI
+CL	07	Región de Coquimbo	CL-CO
+CL	08	Región del Libertador General Bernardo O’Higgins	CL-LI
+CL	10	Región de Magallanes y Antártica Chilena	CL-MA
+CL	11	Región del Maule	CL-ML
+CL	12	Región Metropolitana	CL-RM
+CL	14	Región de los Lagos	CL-LL
+CL	15	Región de Tarapacá	CL-TA
+CL	16	Región de Arica y Parinacota	CL-AP
+CL	17	Región de los Ríos	CL-LR
+CN	01	Anhui	CN-AH
+CN	02	Zhejiang	CN-ZJ
+CN	03	Jiangxi	CN-JX
+CN	04	Jiangsu	CN-JS
+CN	05	Jilin	CN-JL
+CN	06	Qinghai	CN-QH
+CN	07	Fujian	CN-FJ
+CN	08	Heilongjiang	CN-HL
+CN	09	Henan	CN-HA
+CN	10	Hebei	CN-HE
+CN	11	Hunan	CN-HN
+CN	12	Hubei	CN-HB
+CN	13	Xinjiang	CN-XJ
+CN	14	Tibet	CN-XZ
+CN	15	Gansu	CN-GS
+CN	16	Guangxi	CN-GX
+CN	18	Guizhou	CN-GZ
+CN	19	Liaoning	CN-LN
+CN	20	Inner Mongolia	CN-NM
+CN	21	Ningxia	CN-NX
+CN	22	Beijing	CN-BJ
+CN	23	Shanghai	CN-SH
+CN	24	Shanxi	CN-SX
+CN	25	Shandong	CN-SD
+CN	26	Shaanxi	CN-SN
+CN	28	Tianjin	CN-TJ
+CN	29	Yunnan	CN-YN
+CN	30	Guangdong	CN-GD
+CN	31	Hainan	CN-HI
+CN	32	Sichuan	CN-SC
+CN	33	Chongqing	CN-CQ
+CO	01	Amazonas	CO-AMA
+CO	02	Antioquia	CO-ANT
+CO	03	Arauca	CO-ARA
+CO	04	Atlantico	CO-ATL
+CO	08	Caqueta	CO-CAQ
+CO	09	Cauca	CO-CAU
+CO	10	Cesar	CO-CES
+CO	11	Choco	CO-CHO
+CO	12	Cordoba	CO-COR
+CO	14	Guaviare	CO-GUV
+CO	15	Guainia	CO-GUA
+CO	16	Huila	CO-HUI
+CO	17	La Guajira	CO-LAG
+CO	19	Meta	CO-MET
+CO	20	Nariño	CO-NAR
+CO	21	Norte De Santander	CO-NSA
+CO	22	Putumayo	CO-PUT
+CO	23	Quindio	CO-QUI
+CO	24	Risaralda	CO-RIS
+CO	25	Archipielago De San Andres	CO-SAP
+CO	26	Santander	CO-SAN
+CO	27	Sucre	CO-SUC
+CO	28	Tolima	CO-TOL
+CO	29	Valle Del Cauca	CO-VAC
+CO	30	Vaupes	CO-VAU
+CO	31	Vichada	CO-VID
+CO	32	Casanare	CO-CAS
+CO	33	Cundinamarca	CO-CUN
+CO	34	Bogota, D.C.	CO-DC
+CO	35	Bolivar	CO-BOL
+CO	36	Boyaca	CO-BOY
+CO	37	Caldas	CO-CAL
+CO	38	Magdalena	CO-MAG
+CR	01	Provincia de Alajuela	CR-A
+CR	02	Provincia de Cartago	CR-C
+CR	03	Provincia de Guanacaste	CR-G
+CR	04	Provincia de Heredia	CR-H
+CR	06	Provincia de Limón	CR-L
+CR	07	Provincia de Puntarenas	CR-P
+CR	08	Provincia de San José	CR-SJ
+EE	01	Harju maakond	EE-37
+EE	02	Hiiu maakond	EE-39
+EE	03	Ida-Viru maakond	EE-45
+EE	04	Järva maakond	EE-52
+EE	05	Jõgeva maakond	EE-50
+EE	07	Lääne maakond	EE-56
+EE	08	Lääne-Viru maakond	EE-60
+EE	11	Pärnu maakond	EE-68
+EE	12	Põlva maakond	EE-64
+EE	13	Rapla maakond	EE-71
+EE	14	Saare maakond	EE-74
+EE	18	Tartu maakond	EE-79
+EE	19	Valga maakond	EE-81
+EE	20	Viljandi maakond	EE-84
+EE	21	Võru maakond	EE-87
+ES	A	Alicante	ES-A
+ES	AB	Albacete	ES-AB
+ES	AL	Almería	ES-AL
+ES	AV	Ávila	ES-AV
+ES	B	Barcelona	ES-B
+ES	BA	Badajoz	ES-BA
+ES	BI	Vizcaya	ES-BI
+ES	BU	Burgos	ES-BU
+ES	C	A Coruña	ES-C
+ES	CA	Cádiz	ES-CA
+ES	CC	Cáceres	ES-CC
+ES	CE	Ceuta	ES-CE
+ES	CO	Córdoba	ES-CO
+ES	CR	Ciudad Real	ES-CR
+ES	CS	Castellón	ES-CS
+ES	CU	Cuenca	ES-CU
+ES	GC	Las Palmas	ES-GC
+ES	GI	Girona	ES-GI
+ES	GR	Granada	ES-GR
+ES	GU	Guadalajara	ES-GU
+ES	H	Huelva	ES-H
+ES	HU	Huesca	ES-HU
+ES	J	Jaén	ES-J
+ES	L	Lleida	ES-L
+ES	LE	León	ES-LE
+ES	LO	La Rioja	ES-LO
+ES	LU	Lugo	ES-LU
+ES	M	Madrid	ES-M
+ES	MA	Málaga	ES-MA
+ES	ME	Melilla	ES-ML
+ES	MU	Murcia	ES-MU
+ES	NA	Navarra	ES-NA
+ES	O	Asturias	ES-O
+ES	OR	Ourense	ES-OR
+ES	P	Palencia	ES-P
+ES	PM	Baleares	ES-PM
+ES	PO	Pontevedra	ES-PO
+ES	S	Cantabria	ES-S
+ES	SA	Salamanca	ES-SA
+ES	SE	Sevilla	ES-SE
+ES	SG	Segovia	ES-SG
+ES	SO	Soria	ES-SO
+ES	SS	Guipúzcoa	ES-SS
+ES	T	Tarragona	ES-T
+ES	TE	Teruel	ES-TE
+ES	TF	Santa Cruz de Tenerife	ES-TF
+ES	TO	Toledo	ES-TO
+ES	V	Valencia	ES-V
+ES	VA	Valladolid	ES-VA
+ES	VI	Álava	ES-VI
+ES	Z	Zaragoza	ES-Z
+ES	ZA	Zamora	ES-ZA
+HN	01	Atlántida	HN-AT
+HN	02	Choluteca	HN-CH
+HN	03	Colon	HN-CL
+HN	04	Comayagua	HN-CM
+HN	05	Copán	HN-CP
+HN	06	Cortés	HN-CR
+HN	07	El Paraiso	HN-EP
+HN	08	Francisco Morazan	HN-FM
+HN	09	Gracias a Dios	HN-GD
+HN	10	Intibuca	HN-IN
+HN	11	Islas de la Bahía	HN-IB
+HN	12	La Paz	HN-LP
+HN	13	Lempira	HN-LE
+HN	14	Ocotepeque	HN-OC
+HN	15	Olancho	HN-OL
+HN	16	Santa Barbara	HN-SB
+HN	17	Valle	HN-VA
+HN	18	Yoro	HN-YO
+ID	11	Aceh	ID-AC
+ID	12	North Sumatra	ID-SU
+ID	13	Provinsi Sumatera Barat	ID-SB
+ID	14	Provinsi Riau	ID-RI
+ID	15	Provinsi Jambi	ID-JA
+ID	16	Sumatera Selatan	ID-SS
+ID	17	Propinsi Bengkulu	ID-BE
+ID	18	Provinsi Lampung	ID-LA
+ID	19	Kepulauan Bangka Belitung	ID-BB
+ID	21	Provinsi Kepulauan Riau	ID-KR
+ID	31	Jakarta	ID-JK
+ID	32	Jawa Barat	ID-JB
+ID	33	Provinsi Jawa Tengah	ID-JT
+ID	34	Yogyakarta	ID-YO
+ID	35	Jawa Timur	ID-JI
+ID	36	Banten	ID-BT
+ID	51	Provinsi Bali	ID-BA
+ID	52	West Nusa Tenggara	ID-NB
+ID	53	East Nusa Tenggara	ID-NT
+ID	61	Provinsi Kalimantan Barat	ID-KB
+ID	62	Central Kalimantan	ID-KT
+ID	63	Provinsi Kalimantan Selatan	ID-KS
+ID	64	Provinsi Kalimantan Timur	ID-KI
+ID	65	North Kalimantan	ID-KU
+ID	71	Sulawesi Utara	ID-SA
+ID	72	Sulawesi Tengah	ID-ST
+ID	73	Provinsi Sulawesi Selatan	ID-SN
+ID	74	Sulawesi Tenggara	ID-SG
+ID	75	Provinsi Gorontalo	ID-GO
+ID	76	Provinsi Sulawesi Barat	ID-SR
+ID	81	Provinsi Maluku	ID-MA
+ID	82	North Maluku	ID-MU
+ID	91/9101	Kabupaten Fakfak	ID-PB
+ID	91/9102	Kabupaten Kaimana	ID-PB
+ID	91/9103	Kabupaten Teluk Wondama	ID-PB
+ID	91/9104	Kabupaten Teluk Bintuni	ID-PB
+ID	91/9105	Kabupaten Manokwari	ID-PB
+ID	91/9106	Kabupaten Sorong Selatan	ID-PD
+ID	91/9108	Kabupaten Raja Ampat	ID-PD
+ID	91/9109	Kabupaten Tambrauw	ID-PD
+ID	91/9110	Kabupaten Maybrat	ID-PD
+ID	91/9111	Kabupaten Manokwari Selatan	ID-PB
+ID	91/9112	Kabupaten Pegunungan Arfak	ID-PB
+ID	91/9171	Kota Sorong	ID-PD
+ID	94/		-	rows without a regency; set by prefix
+ID	94/9401	Kabupaten Merauke	ID-PS
+ID	94/9402	Kabupaten Jayawijaya	ID-PE
+ID	94/9404	Kabupaten Nabire	ID-PT
+ID	94/9409	Kabupaten Biak Numfor	ID-PA
+ID	94/9410	Kabupaten Paniai	ID-PT
+ID	94/9411	Kabupaten Puncak Jaya	ID-PT
+ID	94/9412	Kabupaten Mimika	ID-PT
+ID	94/9413	Kabupaten Boven Digoel	ID-PS
+ID	94/9414	Kabupaten Mappi	ID-PS
+ID	94/9415	Kabupaten Asmat	ID-PS
+ID	94/9416	Kabupaten Yahukimo	ID-PE
+ID	94/9417	Kabupaten Pegunungan Bintang	ID-PE
+ID	94/9418	Kabupaten Tolikara	ID-PE
+ID	94/9419	Kabupaten Sarmi	ID-PA
+ID	94/9420	Kabupaten Keerom	ID-PA
+ID	94/9426	Kabupaten Waropen	ID-PA
+ID	94/9427	Kabupaten Supiori	ID-PA
+ID	94/9428	Kabupaten Mamberamo Raya	ID-PA
+ID	94/9429	Kabupaten Nduga	ID-PE
+ID	94/9430	Kabupaten Lanny Jaya	ID-PE
+ID	94/9431	Kabupaten Mamberamo Tengah	ID-PE
+ID	94/9432	Kabupaten Yalimo	ID-PE
+ID	94/9433	Kabupaten Puncak	ID-PT
+ID	94/9434	Kabupaten Dogiyai	ID-PT
+ID	94/9435	Kabupaten Intan Jaya	ID-PT
+ID	94/9471	Kota Jayapura	ID-PA
+IT	AG	Agrigento	IT-AG
+IT	AL	Alessandria	IT-AL
+IT	AN	Ancona	IT-AN
+IT	AO	Valle D'Aosta	IT-23
+IT	AP	Ascoli Piceno	IT-AP
+IT	AQ	L'Aquila	IT-AQ
+IT	AR	Arezzo	IT-AR
+IT	AT	Asti	IT-AT
+IT	AV	Avellino	IT-AV
+IT	BA	Bari	IT-BA
+IT	BG	Bergamo	IT-BG
+IT	BI	Biella	IT-BI
+IT	BL	Belluno	IT-BL
+IT	BN	Benevento	IT-BN
+IT	BO	Bologna	IT-BO
+IT	BR	Brindisi	IT-BR
+IT	BS	Brescia	IT-BS
+IT	BT	Barletta-Andria-Trani	IT-BT
+IT	BZ	Bolzano-Bozen	IT-BZ
+IT	CA	Cagliari	IT-CA
+IT	CB	Campobasso	IT-CB
+IT	CE	Caserta	IT-CE
+IT	CH	Chieti	IT-CH
+IT	CL	Caltanissetta	IT-CL
+IT	CN	Cuneo	IT-CN
+IT	CO	Como	IT-CO
+IT	CR	Cremona	IT-CR
+IT	CS	Cosenza	IT-CS
+IT	CT	Catania	IT-CT
+IT	CZ	Catanzaro	IT-CZ
+IT	EN	Enna	IT-EN
+IT	FC	Forli	IT-FC
+IT	FE	Ferrara	IT-FE
+IT	FG	Foggia	IT-FG
+IT	FI	Firenze	IT-FI
+IT	FM	Fermo	IT-FM
+IT	FR	Frosinone	IT-FR
+IT	GE	Genova	IT-GE
+IT	GO	Gorizia	IT-GO
+IT	GR	Grosseto	IT-GR
+IT	IM	Imperia	IT-IM
+IT	IS	Isernia	IT-IS
+IT	KR	Crotone	IT-KR
+IT	LC	Lecco	IT-LC
+IT	LE	Lecce	IT-LE
+IT	LI	Livorno	IT-LI
+IT	LO	Lodi	IT-LO
+IT	LT	Latina	IT-LT
+IT	LU	Lucca	IT-LU
+IT	MB	Monza e Brianza	IT-MB
+IT	MC	Macerata	IT-MC
+IT	ME	Messina	IT-ME
+IT	MI	Milano	IT-MI
+IT	MN	Mantova	IT-MN
+IT	MO	Modena	IT-MO
+IT	MS	Massa-Carrara	IT-MS
+IT	MT	Matera	IT-MT
+IT	NA	Napoli	IT-NA
+IT	NO	Novara	IT-NO
+IT	NU	Nuoro	IT-NU
+IT	OR	Oristano	IT-OR
+IT	PA	Palermo	IT-PA
+IT	PC	Piacenza	IT-PC
+IT	PD	Padova	IT-PD
+IT	PE	Pescara	IT-PE
+IT	PG	Perugia	IT-PG
+IT	PI	Pisa	IT-PI
+IT	PN	Pordenone	IT-PN
+IT	PO	Prato	IT-PO
+IT	PR	Parma	IT-PR
+IT	PT	Pistoia	IT-PT
+IT	PU	Pesaro E Urbino	IT-PU
+IT	PV	Pavia	IT-PV
+IT	PZ	Potenza	IT-PZ
+IT	RA	Ravenna	IT-RA
+IT	RC	Reggio Di Calabria	IT-RC
+IT	RE	Reggio Nell'Emilia	IT-RE
+IT	RG	Ragusa	IT-RG
+IT	RI	Rieti	IT-RI
+IT	RM	Roma	IT-RM
+IT	RN	Rimini	IT-RN
+IT	RO	Rovigo	IT-RO
+IT	SA	Salerno	IT-SA
+IT	SI	Siena	IT-SI
+IT	SO	Sondrio	IT-SO
+IT	SP	La Spezia	IT-SP
+IT	SR	Siracusa	IT-SR
+IT	SS	Sassari	IT-SS
+IT	SU	Sud Sardegna	-	abolished in 2025; Sardinia is set town by town
+IT	SV	Savona	IT-SV
+IT	TA	Taranto	IT-TA
+IT	TE	Teramo	IT-TE
+IT	TN	Trento	IT-TN
+IT	TO	Torino	IT-TO
+IT	TP	Trapani	IT-TP
+IT	TR	Terni	IT-TR
+IT	TS	Trieste	IT-TS
+IT	TV	Treviso	IT-TV
+IT	UD	Udine	IT-UD
+IT	VA	Varese	IT-VA
+IT	VB	Verbano-Cusio-Ossola	IT-VB
+IT	VC	Vercelli	IT-VC
+IT	VE	Venezia	IT-VE
+IT	VI	Vicenza	IT-VI
+IT	VR	Verona	IT-VR
+IT	VT	Viterbo	IT-VT
+IT	VV	Vibo Valentia	IT-VV
+JP	01	Aichi Ken	JP-23
+JP	02	Akita Ken	JP-05
+JP	03	Aomori Ken	JP-02
+JP	04	Chiba Ken	JP-12
+JP	05	Ehime Ken	JP-38
+JP	06	Fukui Ken	JP-18
+JP	07	Fukuoka Ken	JP-40
+JP	08	Fukushima Ken	JP-07
+JP	09	Gifu Ken	JP-21
+JP	10	Gumma Ken	JP-10
+JP	11	Hiroshima Ken	JP-34
+JP	12	Hokkaido	JP-01
+JP	13	Hyogo Ken	JP-28
+JP	14	Ibaraki Ken	JP-08
+JP	15	Ishikawa Ken	JP-17
+JP	16	Iwate Ken	JP-03
+JP	17	Kagawa Ken	JP-37
+JP	18	Kagoshima Ken	JP-46
+JP	19	Kanagawa Ken	JP-14
+JP	20	Kochi Ken	JP-39
+JP	21	Kumamoto Ken	JP-43
+JP	22	Kyoto Fu	JP-26
+JP	23	Mie Ken	JP-24
+JP	24	Miyagi Ken	JP-04
+JP	25	Miyazaki Ken	JP-45
+JP	26	Nagano Ken	JP-20
+JP	27	Nagasaki Ken	JP-42
+JP	28	Nara Ken	JP-29
+JP	29	Niigata Ken	JP-15
+JP	30	Oita Ken	JP-44
+JP	31	Okayama Ken	JP-33
+JP	32	Osaka Fu	JP-27
+JP	33	Saga Ken	JP-41
+JP	34	Saitama Ken	JP-11
+JP	35	Shiga Ken	JP-25
+JP	36	Shimane Ken	JP-32
+JP	37	Shizuoka Ken	JP-22
+JP	38	Tochigi Ken	JP-09
+JP	39	Tokushima Ken	JP-36
+JP	40	Tokyo To	JP-13
+JP	41	Tottori Ken	JP-31
+JP	42	Toyama Ken	JP-16
+JP	43	Wakayama Ken	JP-30
+JP	44	Yamagata Ken	JP-06
+JP	45	Yamaguchi Ken	JP-35
+JP	46	Yamanashi Ken	JP-19
+JP	47	Okinawa Ken	JP-47
+KR	01	제주특별자치도	KR-49
+KR	03	전라북도	KR-45
+KR	05	충청북도	KR-43
+KR	06	강원도	KR-42
+KR	10	부산광역시	KR-26
+KR	11	서울특별시	KR-11
+KR	12	인천광역시	KR-28
+KR	13	경기도	KR-41
+KR	14	경상북도	KR-47
+KR	15	대구광역시	KR-27
+KR	16	전라남도	KR-JEONNAM_GWANGJU
+KR	17	충청남도	KR-44
+KR	18	광주광역시	KR-JEONNAM_GWANGJU
+KR	19	대전광역시	KR-30
+KR	20	경상남도	KR-48
+KR	21	울산광역시	KR-31
+KR	22	세종특별자치시	KR-50
+MN	01	Arhangay Aymag	MN-073
+MN	02	Bayanhongor Aymag	MN-069
+MN	03	Bayan-Ölgiy Aymag	MN-071
+MN	06	Dornod Aymag	MN-061
+MN	07	East Gobi Aymag	MN-063
+MN	08	Dundgovĭ Aymag	MN-059
+MN	09	Dzavhan Aymag	MN-057
+MN	10	Govĭ-Altay Aymag	MN-065
+MN	11	Hentiy Aymag	MN-039
+MN	12	Hovd	MN-043
+MN	13	Hövsgöl Aymag	MN-041
+MN	14	Ömnögovi Province	MN-053
+MN	15	South Khangay	MN-055
+MN	16	Selenge Aymag	MN-049
+MN	17	Sühbaatar Aymag	MN-051
+MN	18	Central Aymag	MN-047
+MN	19	Uvs Aymag	MN-046
+MN	21	Bulgan	MN-067
+MN	23	Darhan-Uul Aymag	MN-037
+MN	24	Govĭ-Sumber	MN-064
+MN	25	Orhon Aymag	MN-035
+MX	01	Aguascalientes	MX-AGU
+MX	02	Baja California	MX-BCN
+MX	03	Baja California Sur	MX-BCS
+MX	04	Campeche	MX-CAM
+MX	05	Coahuila de Zaragoza	MX-COA
+MX	06	Colima	MX-COL
+MX	07	Chiapas	MX-CHP
+MX	08	Chihuahua	MX-CHH
+MX	09	Distrito Federal	MX-CMX
+MX	10	Durango	MX-DUR
+MX	11	Guanajuato	MX-GUA
+MX	12	Guerrero	MX-GRO
+MX	13	Hidalgo	MX-HID
+MX	14	Jalisco	MX-JAL
+MX	15	México	MX-MEX
+MX	16	Michoacán de Ocampo	MX-MIC
+MX	17	Morelos	MX-MOR
+MX	18	Nayarit	MX-NAY
+MX	19	Nuevo León	MX-NLE
+MX	20	Oaxaca	MX-OAX
+MX	21	Puebla	MX-PUE
+MX	22	Querétaro	MX-QUE
+MX	23	Quintana Roo	MX-ROO
+MX	24	San Luis Potosí	MX-SLP
+MX	25	Sinaloa	MX-SIN
+MX	26	Sonora	MX-SON
+MX	27	Tabasco	MX-TAB
+MX	28	Tamaulipas	MX-TAM
+MX	29	Tlaxcala	MX-TLA
+MX	30	Veracruz de Ignacio de la Llave	MX-VER
+MX	31	Yucatán	MX-YUC
+MX	32	Zacatecas	MX-ZAC
+MY	JHR	Johor	MY-01
+MY	KDH	Kedah	MY-02
+MY	KTN	Kelantan	MY-03
+MY	KUL	Kuala Lumpur	MY-14
+MY	LBN	Labuan	MY-15
+MY	MLK	Melaka	MY-04
+MY	NSN	Negeri Sembilan	MY-05
+MY	PHG	Pahang	MY-06
+MY	PJY	Putrajaya	MY-16
+MY	PLS	Perlis	MY-09
+MY	PNG	Pulau Pinang	MY-07
+MY	PRK	Perak	MY-08
+MY	SBH	Sabah	MY-12
+MY	SGR	Selangor	MY-10
+MY	SRW	Sarawak	MY-13
+MY	TRG	Terengganu	MY-11
+PE	01	Amazonas	PE-AMA
+PE	02	Ancash	PE-ANC
+PE	03	Apurimac	PE-APU
+PE	04	Arequipa	PE-ARE
+PE	05	Ayacucho	PE-AYA
+PE	06	Cajamarca	PE-CAJ
+PE	07	Callao	PE-CAL
+PE	08	Cuzco	PE-CUS
+PE	09	Huancavelica	PE-HUV
+PE	10	Huanuco	PE-HUC
+PE	11	Ica	PE-ICA
+PE	12	Junín	PE-JUN
+PE	13	La Libertad	PE-LAL
+PE	14	Lambayeque	PE-LAM
+PE	15/1501	Lima	PE-LMA PE-LIM	Lima province is its own ISO code inside the region name
+PE	15/1502	Barranca	PE-LIM
+PE	15/1503	Cajatambo	PE-LIM
+PE	15/1504	Canta	PE-LIM
+PE	15/1505	Cañete	PE-LIM
+PE	15/1506	Huaral	PE-LIM
+PE	15/1507	Huarochiri	PE-LIM
+PE	15/1508	Huaura	PE-LIM
+PE	15/1509	Oyón	PE-LIM
+PE	15/1510	Yauyos	PE-LIM
+PE	16	Loreto	PE-LOR
+PE	17	Madre De Dios	PE-MDD
+PE	18	Moquegua	PE-MOQ
+PE	19	Pasco	PE-PAS
+PE	20	Piura	PE-PIU
+PE	21	Puno	PE-PUN
+PE	22	San Martín	PE-SAM
+PE	23	Tacna	PE-TAC
+PE	24	Tumbes	PE-TUM
+PE	25	Ucayali	PE-UCA
+PH			-	post office boxes, institutions and new towns without a province
+PH	01	Province of Abra	PH-ABR
+PH	02	Province of Agusan del Norte	PH-AGN
+PH	03	Province of Agusan del Sur	PH-AGS
+PH	04	Province of Aklan	PH-AKL
+PH	05	Province of Albay	PH-ALB
+PH	06	Province of Antique	PH-ANT
+PH	07	Province of Bataan	PH-BAN
+PH	08	Province of Batanes	PH-BTN
+PH	09	Province of Batangas	PH-BTG
+PH	10	Province of Benguet	PH-BEN
+PH	11	Bohol	PH-BOH
+PH	12	Province of Bukidnon	PH-BUK
+PH	13	Province of Bulacan	PH-BUL
+PH	133900000	Capital District	PH-00
+PH	137400000	Eastern Manila District	PH-00
+PH	137500000	Northern Manila District	PH-00
+PH	137600000	Southern Manila District	PH-00
+PH	14	Province of Cagayan	PH-CAG
+PH	15	Province of Camarines Norte	PH-CAN
+PH	16	Province of Camarines Sur	PH-CAS
+PH	17	Province of Camiguin	PH-CAM
+PH	18	Capiz	PH-CAP
+PH	19	Province of Catanduanes	PH-CAT
+PH	20	Province of Cavite	PH-CAV
+PH	21	Province of Cebu	PH-CEB
+PH	22	Province of Basilan	PH-BAS
+PH	23	Province of Eastern Samar	PH-EAS
+PH	25	Province of Davao del Sur	PH-DAS
+PH	26	Province of Davao Oriental	PH-DAO
+PH	27	Province of Ifugao	PH-IFU
+PH	28	Province of Ilocos Norte	PH-ILN
+PH	29	Province of Ilocos Sur	PH-ILS
+PH	30	Province of Iloilo	PH-ILI
+PH	31	Province of Isabela	PH-ISA
+PH	32	Kalinga	PH-KAL
+PH	33	Province of Laguna	PH-LAG
+PH	34	Province of Lanao del Norte	PH-LAN
+PH	35	Province of Lanao del Sur	PH-LAS
+PH	36	Province of La Union	PH-LUN
+PH	37	Province of Leyte	PH-LEY
+PH	38	Province of Marinduque	PH-MAD
+PH	39	Province of Masbate	PH-MAS
+PH	40	Occidental Mindoro	PH-MDC
+PH	41	Oriental Mindoro	PH-MDR
+PH	42	Province of Misamis Occidental	PH-MSC
+PH	43	Province of Misamis Oriental	PH-MSR
+PH	44	Mountain Province	PH-MOU
+PH	46	Province of Negros Oriental	PH-NER
+PH	47	Province of Nueva Ecija	PH-NUE
+PH	48	Province of Nueva Vizcaya	PH-NUV
+PH	49	Province of Palawan	PH-PLW
+PH	50	Province of Pampanga	PH-PAM
+PH	51	Province of Pangasinan	PH-PAN
+PH	53	Province of Rizal	PH-RIZ
+PH	54	Province of Romblon	PH-ROM
+PH	55	Province of Samar	PH-WSA
+PH	56	Province of Maguindanao	PH-MGN PH-MGS	the province was split in 2022; rows not yet assigned
+PH	57	Cotabato	PH-NCO
+PH	58	Province of Sorsogon	PH-SOR
+PH	59	Province of Southern Leyte	PH-SLE
+PH	60	Province of Sulu	PH-SLU
+PH	61	Province of Surigao del Norte	PH-SUN
+PH	62	Province of Surigao del Sur	PH-SUR
+PH	63	Province of Tarlac	PH-TAR
+PH	64	Province of Zambales	PH-ZMB
+PH	65	Province of Zamboanga del Norte	PH-ZAN
+PH	66	Province of Zamboanga del Sur	PH-ZAS
+PH	67	Province of Northern Samar	PH-NSA
+PH	68	Province of Quirino	PH-QUI
+PH	69	Province of Siquijor	PH-SIG
+PH	70	Province of South Cotabato	PH-SCO
+PH	71	Province of Sultan Kudarat	PH-SUK
+PH	72	Province of Tawi-Tawi	PH-TAW
+PH	G8	Province of Aurora	PH-AUR
+PH	H2	Quezon	PH-QUE
+PH	H3	Province of Negros Occidental	PH-NEC
+PH	H6	Apayao	PH-APA
+PH	H9	Biliran	PH-BIL
+PH	I6	Davao de Oro	PH-COM
+PH	I7	Province of Davao del Norte	PH-DAV
+PH	I9	Dinagat Islands	PH-DIN
+PH	J3	Province of Guimaras	PH-GUI
+PH	M9	Province of Sarangani	PH-SAR
+PH	MGN	Maguindanao del Norte	PH-MGN
+PH	MGS	Maguindanao del Sur	PH-MGS
+PH	P3	Davao Occidental	PH-DVO
+PH	ZSI	Province of Zamboanga Sibugay	PH-ZSI
+PY	01	Departamento del Alto Paraná	PY-10
+PY	02	Departamento del Amambay	PY-13
+PY	04	Departamento de Caaguazú	PY-5
+PY	05	Departamento de Caazapá	PY-6
+PY	06	Departamento Central	PY-11
+PY	07	Departamento de Concepción	PY-1
+PY	08	Departamento de la Cordillera	PY-3
+PY	10	Departamento del Guairá	PY-4
+PY	11	Departamento de Itapúa	PY-7
+PY	12	Departamento de Misiones	PY-8
+PY	13	Departamento de Ñeembucú	PY-12
+PY	15	Departamento de Paraguarí	PY-9
+PY	16	Departamento de Presidente Hayes	PY-15
+PY	17	Departamento de San Pedro	PY-2
+PY	19	Departamento de Canindeyú	PY-14
+PY	22	Asunción	PY-ASU
+PY	23	Departamento de Alto Paraguay	PY-16
+PY	24	Departamento de Boquerón	PY-19
+RO	01	Alba	RO-AB
+RO	02	Arad	RO-AR
+RO	03	Argeş	RO-AG
+RO	04	Bacău	RO-BC
+RO	05	Bihor	RO-BH
+RO	06	Bistriţa-Năsăud	RO-BN
+RO	07	Botoşani	RO-BT
+RO	08	Brăila	RO-BR
+RO	09	Braşov	RO-BV
+RO	10	Bucureşti	RO-B
+RO	11	Buzău	RO-BZ
+RO	12	Caraş-Severin	RO-CS
+RO	13	Cluj	RO-CJ
+RO	14	Constanţa	RO-CT
+RO	15	Covasna	RO-CV
+RO	16	Dâmboviţa	RO-DB
+RO	17	Dolj	RO-DJ
+RO	18	Galaţi	RO-GL
+RO	19	Gorj	RO-GJ
+RO	20	Harghita	RO-HR
+RO	21	Hunedoara	RO-HD
+RO	22	Ialomiţa	RO-IL
+RO	23	Iaşi	RO-IS
+RO	25	Maramureş	RO-MM
+RO	26	Mehedinţi	RO-MH
+RO	27	Mureş	RO-MS
+RO	28	Neamţ	RO-NT
+RO	29	Olt	RO-OT
+RO	30	Prahova	RO-PH
+RO	31	Sălaj	RO-SJ
+RO	32	Satu Mare	RO-SM
+RO	33	Sibiu	RO-SB
+RO	34	Suceava	RO-SV
+RO	35	Teleorman	RO-TR
+RO	36	Timiş	RO-TM
+RO	37	Tulcea	RO-TL
+RO	38	Vaslui	RO-VS
+RO	39	Vâlcea	RO-VL
+RO	40	Vrancea	RO-VN
+RO	41	Călăraşi	RO-CL
+RO	42	Giurgiu	RO-GR
+RO	43	Ilfov	RO-IF
+RU		Читинская Область	-	air mail routes, Chukotka and the former Chita oblast; Russia ships by prefix
+RU	01	Адыгея Республика	RU-AD
+RU	03	Алтай Республика	RU-AL
+RU	04	Алтайский Край	RU-ALT
+RU	05	Амурская Область	RU-AMU
+RU	06	Архангельская Область	RU-ARK
+RU	07	Астраханская Область	RU-AST
+RU	08	Башкортостан Республика	RU-BA
+RU	09	Белгородская Область	RU-BEL
+RU	10	Брянская Область	RU-BRY
+RU	11	Бурятия Республика	RU-BU
+RU	12	Чеченская Республика	RU-CE
+RU	13	Челябинская Область	RU-CHE
+RU	16	Чувашская Республика	RU-CU
+RU	17	Дагестан Республика	RU-DA
+RU	19	Ингушетия Республика	RU-IN
+RU	20	Иркутская Область	RU-IRK
+RU	21	Ивановская Область	RU-IVA
+RU	22	Кабардино-Балкарская Республика	RU-KB
+RU	23	Калининградская Область	RU-KGD
+RU	24	Калмыкия Республика	RU-KL
+RU	25	Калужская Область	RU-KLU
+RU	27	Карачаево-Черкесская Республика	RU-KC
+RU	28	Карелия Республика	RU-KR
+RU	29	Кемеровская Область	RU-KEM
+RU	30	Хабаровский Край	RU-KHA
+RU	31	Хакасия Республика	RU-KK
+RU	33	Кировская Область	RU-KIR
+RU	34	Коми Республика	RU-KO
+RU	37	Костромская Область	RU-KOS
+RU	38	Краснодарский Край	RU-KDA
+RU	40	Курганская Область	RU-KGN
+RU	41	Курская Область	RU-KRS
+RU	42	Ленинградская Область	RU-LEN
+RU	43	Липецкая Область	RU-LIP
+RU	44	Магаданская Область	RU-MAG
+RU	45	Марий Эл Республика	RU-ME
+RU	46	Мордовия Республика	RU-MO
+RU	47	Московская Область	RU-MOS
+RU	48	Москва	RU-MOW
+RU	49	Мурманская Область	RU-MUR
+RU	51	Нижегородская Область	RU-NIZ
+RU	52	Новгородская Область	RU-NGR
+RU	53	Новосибирская Область	RU-NVS
+RU	54	Омская Область	RU-OMS
+RU	55	Оренбургская Область	RU-ORE
+RU	56	Орловская Область	RU-ORL
+RU	57	Пензенская Область	RU-PNZ
+RU	59	Приморский Край	RU-PRI
+RU	60	Псковская Область	RU-PSK
+RU	61	Ростовская Область	RU-ROS
+RU	62	Рязанская Область	RU-RYA
+RU	63	Саха (Якутия) Республика	RU-SA
+RU	64	Сахалинская Область	RU-SAK
+RU	65	Самарская Область	RU-SAM
+RU	66	Санкт-Петербург	RU-SPE
+RU	67	Саратовская Область	RU-SAR
+RU	68	Северная Осетия-Алания Республика	RU-SE
+RU	69	Смоленская Область	RU-SMO
+RU	70	Ставропольский Край	RU-STA
+RU	71	Свердловская Область	RU-SVE
+RU	72	Тамбовская Область	RU-TAM
+RU	73	Татарстан Республика	RU-TA
+RU	75	Томская Область	RU-TOM
+RU	76	Тульская Область	RU-TUL
+RU	77	Тверская Область	RU-TVE
+RU	78	Тюменская Область	RU-TYU
+RU	79	Тыва Республика	RU-TY
+RU	80	Удмуртская Республика	RU-UD
+RU	81	Ульяновская Область	RU-ULY
+RU	83	Владимирская Область	RU-VLA
+RU	84	Волгоградская Область	RU-VGG
+RU	85	Вологодская Область	RU-VLG
+RU	86	Воронежская Область	RU-VOR
+RU	88	Ярославская Область	RU-YAR
+RU	90	Пермский Край	RU-PER
+RU	91	Красноярский Край	RU-KYA
+RU	92	Камчатская Область	RU-KAM
+TH	10	Bangkok	TH-10
+TH	11	Samut Prakan	TH-11
+TH	12	Nonthaburi	TH-12
+TH	13	Pathum Thani	TH-13
+TH	14	Phra Nakhon Si Ayutthaya	TH-14
+TH	15	Ang Thong	TH-15
+TH	16	Lopburi	TH-16
+TH	17	Sing Buri	TH-17
+TH	18	Chai Nat	TH-18
+TH	19	Saraburi	TH-19
+TH	20	Chon Buri	TH-20
+TH	21	Rayong	TH-21
+TH	22	Chanthaburi	TH-22
+TH	23	Trat	TH-23
+TH	24	Chachoengsao	TH-24
+TH	25	Prachin Buri	TH-25
+TH	26	Nakhon Nayok	TH-26
+TH	27	Sa Kaeo	TH-27
+TH	30	Nakhon Ratchasima	TH-30
+TH	31	Buri Ram	TH-31
+TH	33	Si Sa Ket	TH-33
+TH	34	Ubon Ratchathani	TH-34
+TH	35	Yasothon	TH-35
+TH	36	Chaiyaphum	TH-36
+TH	37	Amnat Charoen	TH-37
+TH	39	Nong Bua Lam Phu	TH-39
+TH	40	Khon Kaen	TH-40
+TH	41	Udon Thani	TH-41
+TH	42	Loei	TH-42
+TH	43	Nong Khai	TH-43
+TH	44	Maha Sarakham	TH-44
+TH	45	Roi Et	TH-45
+TH	46	Kalasin	TH-46
+TH	47	Sakon Nakhon	TH-47
+TH	48	Nakhon Phanom	TH-48
+TH	49	Mukdahan	TH-49
+TH	50	Chiang Mai	TH-50
+TH	51	Lamphun	TH-51
+TH	52	Lampang	TH-52
+TH	53	Uttaradit	TH-53
+TH	54	Phrae	TH-54
+TH	55	Nan	TH-55
+TH	56	Phayao	TH-56
+TH	57	Chiang Rai	TH-57
+TH	58	Mae Hong Son	TH-58
+TH	60	Nakhon Sawan	TH-60
+TH	61	Uthai Thani	TH-61
+TH	62	Kamphaeng Phet	TH-62
+TH	63	Tak	TH-63
+TH	64	Sukhothai	TH-64
+TH	65	Phitsanulok	TH-65
+TH	66	Phichit	TH-66
+TH	70	Ratchaburi	TH-70
+TH	71	Kanchanaburi	TH-71
+TH	72	Suphanburi	TH-72
+TH	73	Nakhon Pathom	TH-73
+TH	74	Samut Sakhon	TH-74
+TH	75	Samut Songkhram	TH-75
+TH	76	Phetchaburi	TH-76
+TH	77	Prachuap Khiri Khan	TH-77
+TH	80	Nakhon Si Thammarat	TH-80
+TH	81	Krabi	TH-81
+TH	82	Phang Nga	TH-82
+TH	83	Phuket	TH-83
+TH	84	Surat Thani	TH-84
+TH	85	Ranong	TH-85
+TH	86	Chumphon	TH-86
+TH	90	Songkhla	TH-90
+TH	91	Satun	TH-91
+TH	92	Trang	TH-92
+TH	93	Phatthalung	TH-93
+TH	94	Pattani	TH-94
+TH	95	Yala	TH-95
+TH	96	Narathiwat	TH-96
+TR		Kktc	-	Northern Cyprus, not a province of Turkey
+TR	02	Adiyaman	TR-02
+TR	03	Afyonkarahisar	TR-03
+TR	04	Ağri	TR-04
+TR	05	Amasya	TR-05
+TR	07	Antalya	TR-07
+TR	08	Artvin	TR-08
+TR	09	Aydin	TR-09
+TR	10	Balikesir	TR-10
+TR	11	Bilecik	TR-11
+TR	12	Bingöl	TR-12
+TR	13	Bitlis	TR-13
+TR	14	Bolu	TR-14
+TR	15	Burdur	TR-15
+TR	16	Bursa	TR-16
+TR	17	Çanakkale	TR-17
+TR	19	Çorum	TR-19
+TR	20	Denizli	TR-20
+TR	21	Diyarbakir	TR-21
+TR	22	Edirne	TR-22
+TR	23	Elaziğ	TR-23
+TR	24	Erzincan	TR-24
+TR	25	Erzurum	TR-25
+TR	26	Eskişehir	TR-26
+TR	28	Giresun	TR-28
+TR	31	Hatay	TR-31
+TR	32	Mersin(İçel)	TR-33
+TR	33	Isparta	TR-32
+TR	34	İstanbul	TR-34
+TR	35	İzmir	TR-35
+TR	37	Kastamonu	TR-37
+TR	38	Kayseri	TR-38
+TR	39	Kirklareli	TR-39
+TR	40	Kirşehir	TR-40
+TR	41	Kocaeli	TR-41
+TR	43	Kütahya	TR-43
+TR	44	Malatya	TR-44
+TR	45	Manisa	TR-45
+TR	46	Kahramanmaraş	TR-46
+TR	48	Muğla	TR-48
+TR	49	Muş	TR-49
+TR	50	Nevşehir	TR-50
+TR	52	Ordu	TR-52
+TR	53	Rize	TR-53
+TR	54	Sakarya	TR-54
+TR	55	Samsun	TR-55
+TR	57	Sinop	TR-57
+TR	58	Sivas	TR-58
+TR	59	Tekirdağ	TR-59
+TR	60	Tokat	TR-60
+TR	61	Trabzon	TR-61
+TR	62	Tunceli	TR-62
+TR	63	Şanliurfa	TR-63
+TR	64	Uşak	TR-64
+TR	65	Van	TR-65
+TR	66	Yozgat	TR-66
+TR	68	Ankara	TR-06
+TR	69	Gümüşhane	TR-29
+TR	70	Hakkari	TR-30
+TR	71	Konya	TR-42
+TR	72	Mardin	TR-47
+TR	73	Niğde	TR-51
+TR	74	Siirt	TR-56
+TR	75	Aksaray	TR-68
+TR	76	Batman	TR-72
+TR	77	Bayburt	TR-69
+TR	78	Karaman	TR-70
+TR	79	Kirikkale	TR-71
+TR	80	Şirnak	TR-73
+TR	81	Adana	TR-01
+TR	82	Çankiri	TR-18
+TR	83	Gaziantep	TR-27
+TR	84	Kars	TR-36
+TR	85	Zonguldak	TR-67
+TR	86	Ardahan	TR-75
+TR	87	Bartin	TR-74
+TR	88	Iğdir	TR-76
+TR	89	Karabük	TR-78
+TR	90	Kilis	TR-79
+TR	91	Osmaniye	TR-80
+TR	92	Yalova	TR-77
+TR	93	Düzce	TR-81
+UA	01	Cherkaska	UA-71
+UA	02	Chernihivska	UA-74
+UA	03	Chernivetska	UA-77
+UA	04	Dnipropetrovska	UA-12
+UA	05	Donetska	UA-14
+UA	06	Ivano-Frankivska	UA-26
+UA	07	Kharkivska	UA-63
+UA	08	Khersonska	UA-65
+UA	09	Khmelnytska	UA-68
+UA	10	Kirovohradska	UA-35
+UA	12	Kyivska	UA-32
+UA	13	Kyiv	UA-30
+UA	14	Luhanska	UA-09
+UA	15	Lvivska	UA-46
+UA	16	Mykolaivska	UA-48
+UA	17	Odeska	UA-51
+UA	18	Poltavska	UA-53
+UA	19	Rivnenska	UA-56
+UA	21	Sumska	UA-59
+UA	22	Ternopilska	UA-61
+UA	23	Vinnytska	UA-05
+UA	24	Volynska	UA-07
+UA	25	Zakarpatska	UA-21
+UA	26	Zaporizka	UA-23
+UA	27	Zhytomyrska	UA-18
+US			-	military mail; ships by prefix
+US	AK	Alaska	US-AK
+US	AL	Alabama	US-AL
+US	AR	Arkansas	US-AR
+US	AZ	Arizona	US-AZ
+US	CA	California	US-CA
+US	CO	Colorado	US-CO
+US	CT	Connecticut	US-CT
+US	DC	District of Columbia	US-DC
+US	DE	Delaware	US-DE
+US	FL	Florida	US-FL
+US	GA	Georgia	US-GA
+US	HI	Hawaii	US-HI
+US	IA	Iowa	US-IA
+US	ID	Idaho	US-ID
+US	IL	Illinois	US-IL
+US	IN	Indiana	US-IN
+US	KS	Kansas	US-KS
+US	KY	Kentucky	US-KY
+US	LA	Louisiana	US-LA
+US	MA	Massachusetts	US-MA
+US	MD	Maryland	US-MD
+US	ME	Maine	US-ME
+US	MH	Marshall Islands	US-MH
+US	MI	Michigan	US-MI
+US	MN	Minnesota	US-MN
+US	MO	Missouri	US-MO
+US	MS	Mississippi	US-MS
+US	MT	Montana	US-MT
+US	NC	North Carolina	US-NC
+US	ND	North Dakota	US-ND
+US	NE	Nebraska	US-NE
+US	NH	New Hampshire	US-NH
+US	NJ	New Jersey	US-NJ
+US	NM	New Mexico	US-NM
+US	NV	Nevada	US-NV
+US	NY	New York	US-NY
+US	OH	Ohio	US-OH
+US	OK	Oklahoma	US-OK
+US	OR	Oregon	US-OR
+US	PA	Pennsylvania	US-PA
+US	RI	Rhode Island	US-RI
+US	SC	South Carolina	US-SC
+US	SD	South Dakota	US-SD
+US	TN	Tennessee	US-TN
+US	TX	Texas	US-TX
+US	UT	Utah	US-UT
+US	VA	Virginia	US-VA
+US	VT	Vermont	US-VT
+US	WA	Washington	US-WA
+US	WI	Wisconsin	US-WI
+US	WV	West Virginia	US-WV
+US	WY	Wyoming	US-WY
+UY	01	Artigas	UY-AR
+UY	02	Canelones	UY-CA
+UY	03	Cerro Largo	UY-CL
+UY	04	Colonia	UY-CO
+UY	05	Durazno	UY-DU
+UY	06	Flores	UY-FS
+UY	07	Florida	UY-FD
+UY	08	Lavalleja	UY-LA
+UY	09	Maldonado	UY-MA
+UY	10	Montevideo	UY-MO
+UY	11	Paysandu	UY-PA
+UY	12	Rio Negro	UY-RN
+UY	13	Rivera	UY-RV
+UY	14	Rocha	UY-RO
+UY	15	Salto	UY-SA
+UY	16	San Jose	UY-SJ
+UY	17	Soriano	UY-SO
+UY	18	Tacuarembo	UY-TA
+UY	19	Treinta y Tres	UY-TT

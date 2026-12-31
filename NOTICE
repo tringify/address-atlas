@@ -10,3 +10,14 @@ address-atlas includes data derived from:
   against Debian iso-codes https://salsa.debian.org/iso-codes-team/iso-codes
 - Universal Postal Union addressing documents and national postal operators'
   published addressing guidance (facts: postal code formats, address order)
+- GeoNames postal codes, https://www.geonames.org — Creative Commons
+  Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Reduced to
+  ranges of codes per province, with administrative codes mapped to ISO 3166-2
+  and rows corrected; see curated/postal-provinces.json for every change. No
+  rows of the United Kingdom, Canada's full codes or the Netherlands are used
+- Japan Post postal code data, https://www.post.japanpost.jp/zipcode/ — Japan
+  Post claims no copyright in it
+- United States Census Bureau, 2020 ZIP Code Tabulation Area to county
+  relationship file — public domain
+- ISTAT list of Italian municipalities, https://www.istat.it — Creative Commons
+  Attribution 4.0 (facts: which province a Sardinian town belongs to)

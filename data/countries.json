@@ -45,6 +45,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "AD"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -174,6 +177,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "AF"
+   ],
    "uppercase": true
   },
   "province": {
@@ -316,6 +322,9 @@
    },
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "AI"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -378,6 +387,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "AL"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -450,6 +462,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "AM"
+   ],
    "uppercase": true
   },
   "province": {
@@ -612,6 +627,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "AR"
+   ],
    "uppercase": true
   },
   "province": {
@@ -701,6 +719,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "AS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -769,6 +790,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "AT",
+    "A"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -831,6 +856,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "AU"
+   ],
    "uppercase": true
   },
   "province": {
@@ -954,6 +982,9 @@
    },
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "AX"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1017,6 +1048,9 @@
    },
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "AZ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1075,6 +1109,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BA"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1135,6 +1172,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BB"
+   ],
    "uppercase": true
   },
   "province": {
@@ -1208,6 +1248,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BD"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1267,6 +1310,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "BE",
+    "B"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1327,6 +1374,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BF"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1387,6 +1437,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BG"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1444,6 +1497,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BH"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1602,6 +1658,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "BL"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1670,6 +1729,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BM"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1729,6 +1791,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BN"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -1889,6 +1954,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "BR"
+   ],
    "uppercase": true
   },
   "province": {
@@ -2049,6 +2117,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BT"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -2196,6 +2267,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "BY"
+   ],
    "uppercase": true
   },
   "province": {
@@ -2314,6 +2388,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CA"
+   ],
    "uppercase": true
   },
   "province": {
@@ -2398,6 +2475,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "CC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -2620,6 +2700,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CH"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -2768,6 +2851,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CL"
+   ],
    "uppercase": true
   },
   "province": {
@@ -2907,6 +2993,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CN"
+   ],
    "uppercase": true
   },
   "province": {
@@ -3013,6 +3102,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CO"
+   ],
    "uppercase": true
   },
   "province": {
@@ -3124,6 +3216,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CR"
+   ],
    "uppercase": true
   },
   "province": {
@@ -3194,6 +3289,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "CU"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3254,6 +3352,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "CV"
+   ],
    "uppercase": true
   },
   "province": {
@@ -3365,6 +3466,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "CX"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3430,6 +3534,9 @@
    },
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CY"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3496,6 +3603,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "CZ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3557,6 +3667,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "DE",
+    "D"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3617,6 +3731,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "DJ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3675,6 +3792,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "DK"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3775,6 +3895,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "DO"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3833,6 +3956,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "DZ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3892,6 +4018,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "EC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -3955,6 +4084,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "EE"
+   ],
    "uppercase": true
   },
   "province": {
@@ -4051,6 +4183,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "EG"
+   ],
    "uppercase": true
   },
   "province": {
@@ -4140,6 +4275,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "EH"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -4246,6 +4384,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "ES",
+    "E"
+   ],
    "uppercase": true
   },
   "province": {
@@ -4363,6 +4505,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "ET"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -4423,6 +4568,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "FIN",
+    "FI"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -4536,6 +4685,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "FK"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -4608,6 +4760,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "FM"
+   ],
    "uppercase": true
   },
   "province": {
@@ -4687,6 +4842,9 @@
    },
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "FO"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -4746,6 +4904,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "FR",
+    "F"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -4865,6 +5027,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GB"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -4969,6 +5134,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "GE"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5027,6 +5195,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GF"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5105,6 +5276,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GG"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5171,6 +5345,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "GH"
+   ],
    "uppercase": true
   },
   "province": {
@@ -5258,6 +5435,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "GI"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5315,6 +5495,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GL"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5415,6 +5598,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "GN"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5474,6 +5660,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GP"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5584,6 +5773,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GR"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5655,6 +5847,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5717,6 +5912,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "GT"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5783,6 +5981,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GU"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5848,6 +6049,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "GW"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -5914,6 +6118,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "GY"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6036,6 +6243,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "HM"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6100,6 +6310,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "HN"
+   ],
    "uppercase": true
   },
   "province": {
@@ -6184,6 +6397,9 @@
    },
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "HR"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6247,6 +6463,9 @@
    },
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "HT"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6308,6 +6527,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "HU",
+    "H"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6378,6 +6601,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "ID"
+   ],
    "uppercase": true
   },
   "province": {
@@ -6494,6 +6720,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "IE"
+   ],
    "uppercase": true
   },
   "province": {
@@ -6580,6 +6809,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "IL"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6651,6 +6883,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "IM"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6717,6 +6952,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "IN"
+   ],
    "uppercase": true
   },
   "province": {
@@ -6829,6 +7067,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "IO"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -6893,6 +7134,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "IQ"
+   ],
    "uppercase": true
   },
   "province": {
@@ -6984,6 +7228,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "IR"
+   ],
    "uppercase": true
   },
   "province": {
@@ -7078,6 +7325,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "IS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -7137,6 +7387,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "IT",
+    "I"
+   ],
    "uppercase": true
   },
   "province": {
@@ -7328,6 +7582,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "JE"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -7454,6 +7711,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "JO"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -7529,6 +7789,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "JP"
+   ],
    "uppercase": true
   },
   "province": {
@@ -7643,6 +7906,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "KE"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -7699,6 +7965,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "KG"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -7757,6 +8026,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "KH"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -7819,6 +8091,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "KI"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -7936,6 +8211,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "KN"
+   ],
    "uppercase": true
   },
   "province": {
@@ -8078,6 +8356,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "KR"
+   ],
    "uppercase": true
   },
   "province": {
@@ -8161,6 +8442,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "KW"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8224,6 +8508,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "KY"
+   ],
    "uppercase": true
   },
   "province": {
@@ -8298,6 +8585,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "KZ"
+   ],
    "uppercase": true
   },
   "province": {
@@ -8379,6 +8669,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "LA"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8445,6 +8738,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "LB"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8504,6 +8800,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "LC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8563,6 +8862,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "FL",
+    "LI"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8624,6 +8927,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "LK"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8681,6 +8987,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "LR"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8737,6 +9046,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "LS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8798,6 +9110,9 @@
    },
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "LT"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8860,6 +9175,10 @@
    },
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "LU",
+    "L"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -8924,6 +9243,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "LV"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9025,6 +9347,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "MA"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9083,6 +9408,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9145,6 +9473,9 @@
    },
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MD"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9204,6 +9535,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "ME"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9261,6 +9595,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MF"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9323,6 +9660,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "MG"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9388,6 +9728,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MH"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9455,6 +9798,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MK"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9564,6 +9910,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MM"
+   ],
    "uppercase": true
   },
   "province": {
@@ -9655,6 +10004,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MN"
+   ],
    "uppercase": true
   },
   "province": {
@@ -9791,6 +10143,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MP"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9858,6 +10213,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MQ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -9967,6 +10325,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10035,6 +10396,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MT"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10097,6 +10461,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "MU"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10157,6 +10524,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "MV"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10216,6 +10586,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MW"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10280,6 +10653,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MX"
+   ],
    "uppercase": true
   },
   "province": {
@@ -10389,6 +10765,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "MY"
+   ],
    "uppercase": true
   },
   "province": {
@@ -10533,6 +10912,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "NA"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10591,6 +10973,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "NC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10652,6 +11037,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "NE"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10708,6 +11096,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "NF"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -10778,6 +11169,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "NG"
+   ],
    "uppercase": true
   },
   "province": {
@@ -10885,6 +11279,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "NI"
+   ],
    "uppercase": true
   },
   "province": {
@@ -10972,6 +11369,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "NL"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11031,6 +11431,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "NO",
+    "N"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11090,6 +11494,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "NP"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11209,6 +11616,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "NU"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11274,6 +11684,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "NZ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11339,6 +11752,10 @@
    },
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "OM",
+    "PC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11484,6 +11901,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PE"
+   ],
    "uppercase": true
   },
   "province": {
@@ -11573,6 +11993,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PF"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11636,6 +12059,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "PG"
+   ],
    "uppercase": true
   },
   "province": {
@@ -11728,6 +12154,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PH"
+   ],
    "uppercase": true
   },
   "province": {
@@ -11878,6 +12307,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "PK"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11942,6 +12374,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PL"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -11999,6 +12434,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PM"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -12074,6 +12512,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PN"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -12144,6 +12585,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PR"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -12210,6 +12654,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -12274,6 +12721,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PT",
+    "P"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -12333,6 +12784,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PW"
+   ],
    "uppercase": true
   },
   "province": {
@@ -12423,6 +12877,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "PY"
+   ],
    "uppercase": true
   },
   "province": {
@@ -12550,6 +13007,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "RE"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -12617,6 +13077,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "RO"
+   ],
    "uppercase": true
   },
   "province": {
@@ -12727,6 +13190,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "RS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -12804,6 +13270,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "RU"
+   ],
    "uppercase": true
   },
   "province": {
@@ -13008,6 +13477,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SA"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13155,6 +13627,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "SD"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13219,6 +13694,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SE",
+    "S"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13277,6 +13756,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SG"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13349,6 +13831,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SH"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13412,6 +13897,10 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SLO",
+    "SI"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13473,6 +13962,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SJ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13538,6 +14030,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SK"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13640,6 +14135,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SM"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13698,6 +14196,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "SN"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -13762,6 +14263,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "SO"
+   ],
    "uppercase": true
   },
   "province": {
@@ -13997,6 +14501,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "SV"
+   ],
    "uppercase": true
   },
   "province": {
@@ -14170,6 +14677,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "SZ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -14245,6 +14755,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "TC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -14447,6 +14960,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "TH"
+   ],
    "uppercase": true
   },
   "province": {
@@ -14591,6 +15107,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "TJ"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -14693,6 +15212,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "TL"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -14760,6 +15282,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "TM"
+   ],
    "uppercase": true
   },
   "province": {
@@ -14830,6 +15355,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "TN"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -14932,6 +15460,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "TR"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15077,6 +15608,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "TT"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -15139,6 +15673,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "TV"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15229,6 +15766,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "TW"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15321,6 +15861,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "TZ"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15432,6 +15975,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "UA"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15522,6 +16068,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "UG"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -15578,6 +16127,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "UM"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -15653,6 +16205,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "US"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15784,6 +16339,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "UY"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15873,6 +16431,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "UZ"
+   ],
    "uppercase": true
   },
   "province": {
@@ -15950,6 +16511,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "VA"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16012,6 +16576,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "VC"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16072,6 +16639,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "VE"
+   ],
    "uppercase": true
   },
   "province": {
@@ -16163,6 +16733,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "VG"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16230,6 +16803,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "VI"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16311,6 +16887,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "VN"
+   ],
    "uppercase": true
   },
   "province": {
@@ -16450,6 +17029,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "WF"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16512,6 +17094,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "WS"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16571,6 +17156,9 @@
    "prefix": null,
    "required": false,
    "strip": " -.",
+   "typed_prefixes": [
+    "XK"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16671,6 +17259,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "YT"
+   ],
    "uppercase": true
   },
   "province": null,
@@ -16742,6 +17333,9 @@
    "prefix": null,
    "required": true,
    "strip": " -.",
+   "typed_prefixes": [
+    "ZA"
+   ],
    "uppercase": true
   },
   "province": null,
