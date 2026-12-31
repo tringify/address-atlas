@@ -13,10 +13,11 @@
   },
   "files": [
     "dist",
-    "data"
+    "data",
+    "NOTICE"
   ],
   "scripts": {
-    "build": "rm -rf dist data && cp -r ../data data && node gen-data.mjs && tsc"
+    "build": "rm -rf dist data && cp -r ../data data && cp ../LICENSE ../NOTICE ../README.md . && node gen-data.mjs && tsc"
   },
   "devDependencies": {
     "typescript": "5.6.3"
