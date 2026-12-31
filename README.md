@@ -10,7 +10,7 @@ every country, in one dataset with Go and TypeScript packages.
   (`sw1a1aa` → `SW1A 1AA`, `1000001` → `100-0001`, `941051234` → `94105-1234`).
   Full-width characters, `〒` and a country sign are understood too
   (`〒１００－０００１` → `100-0001`, `D-10115` → `10115`).
-- **Province of a postal code**: for 40 countries, the provinces a code can
+- **Province of a postal code**: for 39 countries, the provinces a code can
   belong to (`95014` → `US-CA`).
 - **Provinces**: ISO 3166-2 codes for every country whose addresses name a
   state, province or prefecture. Retired codes stay valid as aliases.

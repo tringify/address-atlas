@@ -108,9 +108,5 @@
   "note": "GeoNames lists the codes in hundreds; Google names the single codes that cross a department border. Cerro Chato (30204, 35200) lies in three departments."},
  "UZ": {"key": 2, "layers": [["rules"]],
   "sources": ["https://www.goldenpages.uz/en/pochta/", "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/uzbEn.pdf"],
-  "rules": {"10": "UZ-TK", "11": "UZ-TO", "12": "UZ-SI", "13": "UZ-JI", "14": "UZ-SA", "15": "UZ-FA", "16": "UZ-NG", "17": "UZ-AN", "18": "UZ-QA", "19": "UZ-SU", "20": "UZ-BU", "21": "UZ-NW", "22": "UZ-XO", "23": "UZ-QR"}},
- "VN": {"key": 2, "layers": [["rules"]],
-  "sources": ["https://luatvietnam.vn/linh-vuc-khac/danh-sach-ma-buu-chinh-cac-tinh-thanh-viet-nam-883-104112-article.html", "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/vnmEn.pdf"],
-  "rules": {"01|02": "VN-13", "03|04|05": "VN-HP", "06|17": "VN-66", "07|08|18": "VN-18", "1[0-4]": "VN-HN", "15|35|36": "VN-68", "16|26": "VN-56", "20|22": "VN-07", "21": "VN-04", "23|24": "VN-69", "25": "VN-09", "30": "VN-01", "31|33": "VN-02", "32": "VN-71", "34": "VN-05", "40|41|42": "VN-21", "43|44": "VN-22", "45|46": "VN-23", "47|48": "VN-25", "49": "VN-26", "50|51|52": "VN-DN", "53|54|60": "VN-29", "55|61|62": "VN-30", "56|63|64": "VN-33", "57|59": "VN-34", "65|66|77": "VN-35", "67|76": "VN-39", "7[0-5]|78": "VN-SG", "80|82|83": "VN-37", "81|84": "VN-45", "85|86|87": "VN-49", "90|91|92": "VN-44", "94|95|96": "VN-CT", "97|98": "VN-59"},
-  "note": "The 34 provinces of 2025."}
+  "rules": {"10": "UZ-TK", "11": "UZ-TO", "12": "UZ-SI", "13": "UZ-JI", "14": "UZ-SA", "15": "UZ-FA", "16": "UZ-NG", "17": "UZ-AN", "18": "UZ-QA", "19": "UZ-SU", "20": "UZ-BU", "21": "UZ-NW", "22": "UZ-XO", "23": "UZ-QR"}}
 }
