@@ -86,7 +86,23 @@ def parse_layout(cc, fmt, has_provinces):
     head = [r for r in lines if r in (["first_name", "last_name"], ["company"])]
     head.sort(key=lambda r: r != ["first_name", "last_name"])
     lines = head + [r for r in lines if r not in head]
-    return lines, envelope
+    return postal_before_province(lines), envelope
+
+
+def postal_before_province(lines):
+    """Forms ask for the postal code before the province, so the code can
+    fill the province in: where the country writes the province first, the
+    postal code moves to just before it (in its row, or into its row)."""
+    flat = [f for r in lines for f in r]
+    if "postal_code" not in flat or "province_code" not in flat:
+        return lines
+    if flat.index("postal_code") < flat.index("province_code"):
+        return lines
+    rows = [[f for f in r if f != "postal_code"] for r in lines]
+    for r in rows:
+        if "province_code" in r:
+            r.insert(r.index("province_code"), "postal_code")
+    return [r for r in rows if r]
 
 
 def postal_format(rule, typed, pattern):
