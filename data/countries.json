@@ -836,8 +836,8 @@
    ],
    [
     "city",
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -1153,8 +1153,8 @@
    ],
    [
     "city",
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -1928,10 +1928,8 @@
    ],
    [
     "city",
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -2364,8 +2362,8 @@
    ],
    [
     "city",
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -3184,12 +3182,10 @@
     "address2"
    ],
    [
+    "postal_code",
     "province_code",
     "city",
     "district"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -4162,10 +4158,8 @@
     "city"
    ],
    [
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -4733,8 +4727,8 @@
    ],
    [
     "city",
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -6291,10 +6285,8 @@
    ],
    [
     "city",
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -6583,8 +6575,8 @@
     "city"
    ],
    [
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -6697,10 +6689,8 @@
     "city"
    ],
    [
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -7116,10 +7106,8 @@
    ],
    [
     "city",
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -7200,6 +7188,7 @@
     "company"
    ],
    [
+    "postal_code",
     "province_code"
    ],
    [
@@ -7211,9 +7200,6 @@
    ],
    [
     "address2"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -8191,10 +8177,8 @@
    ],
    [
     "city",
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -8330,6 +8314,7 @@
     "company"
    ],
    [
+    "postal_code",
     "province_code",
     "city",
     "district"
@@ -8339,9 +8324,6 @@
    ],
    [
     "address2"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -8485,8 +8467,8 @@
     "address2"
    ],
    [
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -9978,8 +9960,8 @@
     "city"
    ],
    [
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -12767,8 +12749,8 @@
    ],
    [
     "city",
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -13249,10 +13231,8 @@
     "city"
    ],
    [
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -14240,8 +14220,8 @@
    ],
    [
     "city",
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -14941,8 +14921,8 @@
     "city"
    ],
    [
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -15261,10 +15241,8 @@
     "city"
    ],
    [
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -15955,10 +15933,8 @@
     "city"
    ],
    [
+    "postal_code",
     "province_code"
-   ],
-   [
-    "postal_code"
    ]
   ],
   "postal": {
@@ -16179,8 +16155,8 @@
    ],
    [
     "city",
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
@@ -16868,8 +16844,8 @@
     "city"
    ],
    [
-    "province_code",
-    "postal_code"
+    "postal_code",
+    "province_code"
    ]
   ],
   "postal": {
